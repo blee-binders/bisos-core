@@ -25,9 +25,8 @@
 ####+BEGIN: blee:bxPanel:terseTreeNavigator :panelsList "bxPanel"
 * [[elisp:(show-all)][(>]] [[elisp:(describe-function 'org-dblock-write:blee:bxPanel:terseTreeNavigator)][dbf]]
 * +
-*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/BxIso")][BxIso]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/BxU")][BxU]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/bisosBaseDirs")][bisosBaseDirs]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/bisosGitRepoBases")][bisosGitRepoBases]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/districtBaseDirs")][districtBaseDirs]] *|*
-*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/siteBaseDirs")][siteBaseDirs]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/uniformBaseDirs")][uniformBaseDirs]] *|*
-*   /Ancestors/  :: [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/baseDirs/bisosGitRepoBases")][bisosGitRepoBases]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/baseDirs/_nodeBase_")][ =baseDirs= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/_nodeBase_")][ =bisos-core= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/_nodeBase_")][ = /<panels>/ = ]] *|* [[elisp:(dired "//bisos")][ ~bisos~ ]] *|*
+*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/bisosBaseDirs")][bisosBaseDirs]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/bisosGitRepoBases")][bisosGitRepoBases]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/uniformBaseDirs")][uniformBaseDirs]] *|* 
+*   /Ancestors/  :: [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/baseDirs/bisosGitRepoBases")][bisosGitRepoBases]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/baseDirs/_nodeBase_")][ =baseDirs= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/_nodeBase_")][ =bisos-core= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/_nodeBase_")][ = /<panels>/ = ]] *|* [[elisp:(dired "//bisos")][ ~bisos~ ]] *|* 
 *                                   _━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━_                          [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :title "Overview" :anchor "Panel"
@@ -43,9 +42,6 @@
 * /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_     [[elisp:(outline-show-subtree+toggle)][| _Related Chained Panels_: |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
-####+BEGIN: blee:bxPanel:linkWithTreeElem :agenda t :sep nil :outLevel 2 :model "auto" :foldDesc "auto" :destDesc "BISOS Provioning Model" :dest "/bisos/panels/bisos-model/bisosProvisioning"
-* [[elisp:(show-all)][(>]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]] [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-model/bisosProvisioning")][@ ~BISOS Provioning Model~ @]]  [[elisp:(org-cycle)][| *=* |]] :: /Agenda/ <<PROBLEM: Missing FV /bisos/panels/bisos-model/bisosProvisioning/foldDesc>> [[elisp:(org-shifttab)][<)]] E|
-####+END
 ####+BEGIN: blee:bxPanel:linkWithTreeElem :agenda t :sep nil :outLevel 2 :model "auto" :foldDesc "auto" :destDesc "Platform Updates" :dest "/bisos/git/auth/bxRepos/blee-binders/bisos-core/platform/platformUpdates/_nodeBase_"
 * [[elisp:(show-all)][(>]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]] [[elisp:(blee:bnsm:panel-goto "/bisos/git/auth/bxRepos/blee-binders/bisos-core/platform/platformUpdates/_nodeBase_")][@ ~Platform Updates~ @]]  [[elisp:(org-cycle)][| *=* |]] :: /Agenda/ <<platformUpdates>> [[elisp:(org-shifttab)][<)]] E|
 ####+END
@@ -56,13 +52,6 @@
 * /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_     [[elisp:(outline-show-subtree+toggle)][| _Related ICMs Introductions_: |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
-####+BEGIN: blee:panel:icm:py:intro :outLevel 1 :sep t :folding? nil :label "platform" :icmName "bx-platformInfoManage.py" :comment "" :afterComment ""
-* /[[elisp:(beginning-of-buffer)][|^]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]] [[elisp:(delete-other-windows)][|1]]/
-* [[elisp:(show-all)][(>]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  /platform/ :: [[elisp:(lsip-local-run-command "bx-platformInfoManage.py -i examples")][bx-platformInfoManage.py]]  [[elisp:(lsip-local-run-command "bx-platformInfoManage.py -i visit")][visit]]  [[elisp:(lsip-local-run-command "bx-platformInfoManage.py -i describe")][describe]] *|*  == *|*   [[elisp:(org-shifttab)][<)]] E|
-####+END:
-####+BEGIN: blee:panel:icm:py:cmnd :outLevel 1 :sep nil :folding? nil :label "platform" :icmName "bx-platformInfoManage.py -i pkgInfoParsGet" :comment "" :afterComment ""
-* [[elisp:(show-all)][(>]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  /platform/ :: [[elisp:(lsip-local-run-command "bx-platformInfoManage.py -i pkgInfoParsGet")][bx-platformInfoManage.py -i pkgInfoParsGet]] *|*  == *|*    [[elisp:(org-shifttab)][<)]] E|
-####+END:
 ####+BEGIN: blee:panel:icm:py:intro :outLevel 1 :sep nil :folding? nil :label "bases" :icmName "bx-bases" :comment "" :afterComment ""
 * [[elisp:(show-all)][(>]] [[elisp:(blee:menu-sel:outline:popupMenu)][+-]] [[elisp:(blee:menu-sel:navigation:popupMenu)][==]]  /bases/ :: [[elisp:(lsip-local-run-command "bx-bases -i examples")][bx-bases]]  [[elisp:(lsip-local-run-command "bx-bases -i visit")][visit]]  [[elisp:(lsip-local-run-command "bx-bases -i describe")][describe]] *|*  == *|*   [[elisp:(org-shifttab)][<)]] E|
 ####+END:
@@ -83,7 +72,7 @@
 *** /bisos/git/anon
 *** /bisos/git/auth
 *** /bisos/git/anon/bxRepos
-*** /bisos/git/bxRepos -> /bisos/git/anon/bxRepos
+*** /bisos/git/bxRepos -> /bisos/git/anon/bxRepos (or /bisos/git/auth/bxRepos: the one in use)
 *** /bisos/git/anon/ext
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep nil :title "/bisos/git/anon generated repos" :anchor "" :extraInfo "bx-repos"
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| */bisos/git/anon generated repos:* |]]  bx-repos  [[elisp:(org-shifttab)][<)]] E|

@@ -1,0 +1,786 @@
+#+title: Work Plan
+#+DATE: <2026-06-10 Wed 13:54>
+#+AUTHOR: Mohsen BANAN
+#+OPTIONS: toc:4
+#+TAGS: me ai aiAndMe
+
+# Provenance (installed once by aiActivity.cs --- not regenerated):
+#   Date:      2026-12-24T05:19:04+00:00
+#   User:      bystar
+#   Templates: /bisos/git/auth/bxRepos/bxObjects/aiActivityTemplates
+#   Command:   /bisos/venv/py3/devbin/aiActivity.cs -i initiateSub --activity=blee-panels
+
+####+BEGIN: b:ai:file/particulars
+* AI Working Context
+  Working Directory: /bisos/git/auth/bxRepos/blee-binders/bisos-core/modelAndTerminology
+  File: /bisos/git/auth/bxRepos/blee-binders/bisos-core/modelAndTerminology/AI-WorkPlan.org
+  Activity: blee-panels
+  Companion Docs: AI-Activity.org, AI-DevStatus.org
+####+END:
+
+####+BEGIN: b:ai:workflow/driver
+*  [[elisp:(revert-buffer)][revert-buffer]] | [[elisp:(toggle-read-only)][read/wr]] | [[elisp:(show-all)][Show-All]]  [[elisp:(org-shifttab)][Overview]]  [[elisp:(progn (org-shifttab) (org-content))][Content]] | [[elisp:(delete-other-windows)][(1)]] | [[elisp:(progn (save-buffer) (kill-buffer))][S&Q]] [[elisp:(save-buffer)][Save]] [[elisp:(kill-buffer)][Quit]] [[elisp:(bury-buffer)][Bury]] [[elisp:(magit)][Magit]]
+*  [[elisp:(org-cycle)][AI Workflow Driver]]  --  *$Emacs*  *^Bash*  /@VS Code/  #prompt-claude  _!submit-claude_
+  State     :: (Refresh, on the Info line, shows the session)
+  Info      :: *[[elisp:(b:ai:workflow/driver/refresh)][$Refresh]]* | *[[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/bisos-pip/bisos.aiActivity/newStart/_nodeBase_")][$Panel]]* | *[[elisp:(b:vscode:claude/dispatch)][$Transient]]* | *[[elisp:(b:vscode/partnerShow)][$partner]]* | *[[file:/bisos/git/bxRepos/blee/vscode-claude/README.org][$vscode-claude-README]]* | *[[file:/bisos/git/bxRepos/bisos-pip/aiActivity/README.org][$aiActivity-README]]*
+  newStart  :: *[[bashRun:vscodeClaude-assemble.cs -i fullCheck][$setup-check]]* | *[[bashRun:vscodeClaude-assemble.cs -i fullUpdate][$setup]]* | *[[elisp:(b:vscode/init)][$partner-init]]* | [[aiActivity:session-start][#session-start]] | _[[aiActivity:S=session-start][!session-start]]_
+  VS Code   :: *[[bashRunHere:vscode.cs][^vscode.cs]]* | *[[bashRunHere:vscodeClaude.cs][^vscodeClaude.cs]]* | /[[elisp:(b:vscode/fileOpen)][@Visit]]/ | /[[elisp:(b:vscode/rootOpen)][@root-window]]/   <- Ctrl+K Ctrl+E
+  Session   :: *[[elisp:(b:vscode:claude/sessionSelect)][$select-session]]* | [[aiActivity:session-start][#session-start]] | [[aiActivity:session-report][#session-report]] | [[aiActivity:session-summary][#session-summary]] | _[[aiActivity:S=session-start][!session-start]]_
+  Activity  :: *[[bashRunHere:aiActivity.cs][^aiActivity.cs]]* | [[aiActivity:activity-reach][#activity-reach]] | [[aiActivity:activity-report][#activity-report]] | _[[aiActivity:S=activity-reach][!activity-reach]]_
+  Read      :: [[aiActivity:status-read][#status-read]] | [[aiActivity:archive-read][#archive-read]] | [[aiActivity:ai-outputs][#ai-outputs]] | _[[aiActivity:S=status-read][!status-read]]_ | _[[aiActivity:S=archive-read][!archive-read]]_ | _[[aiActivity:S=ai-outputs][!ai-outputs]]_
+  Work      :: [[aiActivity:todo-do][#todo-do]] | [[aiActivity:todo-done][#todo-done]] | _[[aiActivity:S=todo-do][!todo-do]]_ | _[[aiActivity:S=todo-done][!todo-done]]_ | *[[elisp:(b:ai:workflow/driver/aiOutputsVisit)][$Visit-AiOutputs]]*
+  Record    :: [[aiActivity:status-update][#status-update]] | [[aiActivity:archive-update][#archive-update]] | [[aiActivity:context-trim][#context-trim]] | _[[aiActivity:S=status-update][!status-update]]_ | _[[aiActivity:S=archive-update][!archive-update]]_
+  Git       :: [[aiActivity:git-uncommitted-list][#git-uncommitted-list]] | [[aiActivity:git-commit-msg][#git-commit-msg]] | _[[aiActivity:S=git-uncommitted-list][!git-uncommitted-list]]_ | _[[aiActivity:S=git-commit-msg][!git-commit-msg]]_
+  Close     :: [[aiActivity:session-verify][#session-verify]] | [[aiActivity:skills-improve][#skills-improve]] | _[[aiActivity:S=git-commit-walk][!git-commit-walk]]_ | _[[aiActivity:S=git-pull-list-add][!git-pull-list-add]]_
+  newResume :: *[[bashRun:git -C /bxRepos/blee-binders/evolution pull --rebase][$outputs-pull]]* | *[[elisp:(b:ai:workflow/driver/pullListVisit)][$pull-list]]* | *[[bashRun:pipPkgsStatus.cs -i pkgsStatus][$pipPkgsStatus]]* | [[aiActivity:newResume-confirm][#newResume-confirm]] | _[[aiActivity:S=newResume-confirm][!newResume-confirm]]_
+
+####+END:
+
+This Work Plan file drives the AI collaborative development.
+Interactions are broken down into "Stages". Each Stage has a set
+of TODOs that I work with Claude to accomplish.
+
+Note to a fresh Claude: read this file together with AI-WORKFLOW.org,
+AI-Activity.org and AI-DevStatus.org to orient yourself. The =<<Context Confirmation>>=
+TODO below is the standard first step, or use =/bx-session-start= as the automated equivalent.
+TODOs tagged =:ai:= are assigned to Claude. After completing a TODO, summarize results
+under =----- Results: ------= and mark it DONE.
+
+
+* Overview, Purpose and Context
+
+<<Overview>>
+
+Description of the specifics of this particular AI-Activity comes here.
+
+
+* Stage 0: Confirm AI's Understanding of This Repo's Context
+
+Goal: Confirm AI's understanding of the context and capture that in [[Context Confirmation]] TODO.
+
+
+* Stage 0 TODOs
+** +
+** LOOP [#A] <<Context Confirmation>> for AI (typically triggered by /bx-session-start) :aiAndMe:
+SCHEDULED: <2026-06-09 Tue>
+Must be repeated each time a new Claude instance is started here.
+Based on the series of files starting from CLAUDE.md in this repo,
+describe succinctly what you have understood.
+Enumerate explicitly which files you have imported and which you have considered.
+Prompt the user to confirm that the desired/appropriate model (/model) is being used for this project.
+Since this is to be repeated, leave the todo tag as LOOP.
+** -
+
+* Stage 1: Misc Place Holder 
+
+<<Stage 1>>
+
+Goal: A placeholder for misc ideas and TODOs
+
+
+* Stage 1 TODOs (Misc)
+** +
+** TODO [#C] A Placeholder
+** -
+
+
+* Stage 2: Platform Model and Terminology --- One Source of Truth
+
+<<Stage 2>>
+
+Goal: this panel (=_nodeBase_/fullUsagePanel-en.org=) is the single source of truth for the platform
+model and its terms. Code (bisos.platform, later) and other documents point to its anchors and do not
+re-define them.
+
+Origin: rawBisosCBMs (bxGenesis/start) Stage 2, cbmQualifiers by platform type, which is the
+PlatformModel of this panel. "Container" was overloaded: before 2023 it meant BPO-Container (a
+platform that holds BPOs, through a site); now it also means a virtualization container (docker,
+podman). The first sense is renamed Sited-Platform.
+
+Decided (Mohsen, 2026-12-24):
+- Two build paths from a Raw-Platform (a generic, reproducible platform):
+  - Generic (no site): Fresh-Debian -> Raw-Platform -> RawCbm-Platform. The CBMs of =bro_rawBisos=,
+    for generic work before a site exists and for CI/CD regression of CBMs.
+  - Sited: Fresh-Debian -> Raw-Platform -> Reg-Platform -> Sited-Platform. The CBMs of the
+    platform's sysChar-BPO, which fully defines it, so it can be regenerated (disposable).
+  (Corrected the same day: Reg-Platform first came after RawCbm-Platform.)
+- A platform's character is defined by its sysChar-BXO: =bro_rawBisos= (a BRO, as there is no site,
+  so no BPOs; used read-only as a BSO on most platforms) or its sysChar-BPO.
+- Reg-Platform: the sysChar-BPO is identified in the site's CMDB (a site BPO maintained by the
+  registrar). A Box is probed and mapped to the CMDB, and registered (creating a new sysChar-BPO)
+  if it is not there; a KVM Guest's sysChar-BpoId is specified when it is materialized.
+- Docker containers are used only for rawBisos materialization, and will likely stay so.
+- Platform-BPO and sysChar-BPO are synonyms (existing code uses both).
+- BPO-Container and BPO-Platform are replaced by Sited-Platform; BSO-Platform folds into Raw-Platform.
+- A Box is always physical; a virtual machine is a Guest.
+- A BXO is a BPO, BRO, BFO (read/write, file based, no repo) or BSO (any of them used read-only,
+  as a data source); BSO is defined once, in BXO Types.
+
+* Stage 2 TODOs  -- In Progress
+** +
+** TODO [#A] <<2.1>> The platform stages: Sited-Platform, RawCbm-Platform, Reg-Platform :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:IMPORTANCE: High
+:REPO: this
+:BASE: this
+:FOUND: <2026-12-24 Thu>
+:END:
+In section "System, Platform, BpoHolder" (anchor =Systems Terminology=), per the decisions of [[Stage 2]].
+----- Results: ------
+<2026-12-24 Thu> Edited the section body (Claude):
+- Box: always physical; a virtual machine is a Guest.
+- Platform: any stage from Raw-Platform on; the build-evolution line.
+- Raw-Platform (BSO-Platform folded in), new RawCbm-Platform, Reg-Platform, new Sited-Platform;
+  BPO-Container and BPO-Platform removed.
+- BSO points to =bxo=; Platform-BPO belongs to a Sited-Platform (sysChar).
+- Typos: becoming, Virtualization, Orphan, Bootstrapping.
+Then corrected (Claude, with Mohsen): the two paths (generic: RawCbm-Platform; sited: Reg-Platform
+after Raw-Platform, then Sited-Platform by the sysChar-BPO's CBMs); new =sysChar-BXO= entry (generic
+=bro_rawBisos=, specific Platform-BPO); Reg-Platform as identifying the Platform-BPO in the CMDB (Box
+probed or registered, KVM Guest given its sysChar-BpoId); Platform-BPO = sysChar-BPO, an =ic-= BxIE;
+"disposable" in both senses; docker only for rawBisos. In BXO Types: BFO has no repo; BSO is a way
+of use (read-only), not a fourth kind. Dropped "registration can be a capability".
+Left to Mohsen: the header's =:title= and =:extraInfo= ("BSOs vs BPOs (Static vs Portable)" contrasts a
+way of use with a kind); proposed "System, Platform, Sited-Platform" and "sysChar-BRO vs sysChar-BPO".
+Open: ChromeOsDeb (a Debian VM in a ChromeBox) is still listed as a kind of BISOS-Compatible-Box, but a
+Box is now physical: it is a Guest on a ChromeBox (2.2).
+** TODO [#A] <<2.2>> PlatformModel and Purpose :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+Host, Guest, Pure, extended with virtualization containers (docker, podman; privileged or not).
+Docker is used only for rawBisos materialization, so container models matter on the generic path;
+on the sited path the Platform-BPO already says which CBMs a platform gets.
+Proposed (Claude): two axes, the enclosure (pure, vm.kvm, container.docker...) and what a platform
+can host (kvm, docker); hierarchical dotted names matched by prefix. Purpose: the UsageEnvironment
+and ServiceEnvironment lines (bisos.cntnr's Purposes: LinuxU, Server, Devel, Generic). Which are
+detected and which declared. Then the enums in bisos.platform, pointing to these anchors, replacing
+the three detectors (capability cbmVerify, lcnt lcntMultiMediaInfo, bsip4 sysChar_lib.sh) and
+bisos.cntnr's Models.
+----- Results: ------
+<2026-12-25 Fri> Panel section "Platform Character: Models, Abodes, Purposes, Distros" (anchor
+=Platform-Character=), after "System, Platform, BpoHolder" (Claude, agreed by Mohsen): the =pmp_= id and its
+initials as stored data; a table per enum of =bisos.platform= =platformCharName.py= (member, initial, status,
+meaning); Models vs the detected PlatformModel, Purposes vs rawBisosType; an "On this platform" button
+(=cntnrCharName.cs -i withInitialsName_getDict HSS-1001=, until =platformCharName.cs= is released). A glossary
+row; the Non-Virtualized "Realized in" line and the CapabilityQualifier note now point to it.
+Open, listed in the section for this TODO to decide (code unchanged): Abodes has no Edge; Auto (A), Mobile (M)
+and Rim_outer (Ro) are one abode; Svc (Se) and Svc_interior (Si) against one Public Rings; no deb13 in
+Distros; two-letter abode initials cannot be parsed back from an id; Models has no container.
+Checked: max visible width 105; panelCheck shows only the generated =lpCurrentsAdmin.sh= problem.
+<2026-12-25 Fri> Decided (Mohsen): rawBisosType is deleted; it overlapped Purposes. common = Generic,
+usageEnv = LinuxU, server = Server, devel = Devel. The term is *PlatformPurpose* (the enum stays =Purposes=).
+Found (Claude): Purposes is defined in Python only (=bisos.platform= =platformCharName.py=); Bash carries the
+name as a string and tests only =Generic=. The Platform-BPO stores it as the file-param =function=, at
+=~pmp_<id>/<containerId>/self/container.fps/function=, copied by =containerRepoSelf.sh -i selfUpdateFull=
+from the registrar's =<siteContainersBase>/<model>/<abode>/<purpose>/<nu>/= (option =--purpose=).
+Done: the panel's Purposes entry (anchor =PlatformPurpose=: the mapping, where defined, where stored, the
+three names, the generic Platform-BPOs =pmp_VAG-deb12_=); glossary row; the CapabilityQualifier table, bullet
+and "On this platform" line; open point 7 (where a RawCbm-Platform declares it). Elsewhere:
+bxGenesis/start =rawBisosCBMs/README.org=; here, superseded notes on the Stage 3 goal and 3.3, and 3.3 step 7.
+Checked: the edited lines within 105; panelCheck only the generated =lpCurrentsAdmin.sh= problem.
+<2026-12-25 Fri> =thisSys.sh= in bisos-pip/platform =py3/bin/= (Mohsen's request; Claude): a read-only report of
+this platform's character against bisos.platform's enum modules, on both paths (this.sh, bsip4's
+=cntnrThisManage.sh=, works on a sited platform only: here it fails, no =/bisos/var/bpoId/sysChar.fp=).
+Sections: Platform-BPO and path, Model (detected; registered), Abode, Purpose (file-param =function=), Distro,
+CBM tree gates, Site; each finding tagged with who acts ([bro_rawBisos], [rawBisos build], [bisos.platform],
+[Platform-BPO], [CBS]); exit 1 on a FAIL. In the style of bisos.dockerProc's =hostPodmanVerify.sh=.
+On this docker Raw-Platform: 4 PASS, 2 WARN, 2 FAIL --- FAIL [bro_rawBisos] no PlatformPurpose declared (no
+place for it); FAIL [bisos.platform] deb13 not in Distros; WARN Models has no container; WARN [CBS] no CBS
+checks its CapabilityQualifiers. Not tested: the sited branch (no sited platform here); not on PATH until
+=pypiProc.sh= (which also adds it to setup.py's scripts).
+Later the same day: =thisSys.sh= deleted before it was committed (out of bash, Mohsen); =platformBxo.cs= replaces it.
+<2026-12-25 Fri> Platform Construction (Mohsen's section, then decided together): always through a Platform-BXO,
+of three kinds --- Generic-Public (the BSO bro_rawBisosPlatform), Generic-Sited (a shared BPO used as a BSO,
+=~pmp_VAG-deb13_=), Specific-Sited (=~pmp_PSS-1002=). Found (bsip4): a generic pmp_ BPO is created once per site
+by =sysCharGenericsRealize.sh= from =/bisos/admin/sysChar/generics/=, cloned on each guest, which conveys its own
+facts into the host-local =var/sysCharConveyInfo= and pushes nothing back. =/bisos/admin/sysChar=: =generics= is
+only a list of generic classes (read by =vis_containersGenericsAssignList=); =siteGenesis= is read by nothing and
+stale (copies of =VSG-deb11_=). Decided: bro_rawBisosPlatform gets a pmp_ BPO's layout, committed, as cid
+=GAG-raw_= (Generic, Auto, Generic; purpose fixed), with the open values =detected= and conveyed per host;
+no =sysChar.fp= on Generic-Public; readers in Python (=platformBxo=), not bash; bro_dockerfiles' profile
+names (confined, privileged, rootless-sysd).
+Done: the panel (=Platform-Construction= entry: kinds, platforms of construction with bro_dockerfiles, the common
+layout, conveying, the Generic-Sited flow, =/bisos/admin/sysChar=; a Glossary row; Models gains Generic; open
+items 6 and 7 updated); bisos-pip/platform: =Models.Generic= ('G'), =platformBxo.py= (=character=, =detect=,
+=conveyDetected=, =checks=; Cmnds =charRead=, =charReport=, =conveyUpdate=) and =bin/platformBxo.cs=, dblocks by
+Blee; bxObjects/bro_rawBisos: =GAG-raw_/self/{container,box}.fps=, =GAG-raw_/steady/net/networkMode.fp=,
+=sysChar/{sysInfo,virtSpec}.fps= (written with =fileParamManage.cs=), the link =var ->
+/bisos/var/bpoId/bro_rawBisosPlatform=, and a README section; bsip4 =bsipProvision.sh=: =platformBxo.cs -i
+conveyUpdate= after =platformBase update=, guarded until a release carries it.
+Tested here (PYTHONPATH=py3): =GAG-raw_= parses back; =charReport= before conveying (2 FAIL: distro detected,
+conveyInfo empty), =conveyUpdate= (container.docker, docker, deb13, profile privileged, guessed), =charReport=
+after: 7 PASS, 1 FAIL (deb13 not in Distros: open item 4). Not done: =Distros.deb13=; the profile from
+bro_dockerfiles (the channel =~bystar/raw-bisos= is inherited by the systemd images via =FROM=, so a profile
+must be written per leaf); a sited platform (no pmp_ here); the reinstall (=pypiProc.sh=).
+Later the same day (Mohsen): =platformStub.cs= deleted (an empty template, used by nothing; =setup.py= still lists it
+until =pypiProc.sh= regenerates it). =Distros.deb13= added (open item 4 done). The channel, as dockerProc's:
+bisos.dockerProc =containerProc_csu.py= writes =~bystar/fromDockerProc/raw-bisos.fps= (=profile=, =engine=,
+=release=, =image=, =leaf=, from the leaf's path) into the running container, with =engine exec -u bystar=:
+=containerProc_exec_conveyFromDockerProc=, and first in =containerProc_exec_installRawBisos=; =fromDockerProc/=
+leaves room for more =.fps=. No Dockerfile changes, no image rebuild. =platformBxo= reads it (default
+=--channel=), conveys =profile=, =engine=, =image=, =leaf= and =profileSystemd=, removes its own stale names, and
+=charReport= WARNs on a guessed profile, an engine that disagrees, or a profile against PID 1. READMEs of
+bro_dockerfiles and bisos.dockerProc, and the panel, describe the channel.
+Tested here: the writer's bash against a scratch directory (a podman rootless-sysd leaf: five fps, =value= and
+=_tree_= as fileParamManage.cs writes them); =conveyUpdate --channel=<it>= then =charReport= (WARN: channel engine
+podman, detected docker), then =conveyUpdate= alone (stale names removed): 10 PASS, 1 WARN (profile guessed).
+Not tested: a real container from dockerProc (this host is one, and dockerProc refuses to run inside a container);
+the standalone way (=containerManage.sh=) writes no channel: its profile is guessed.
+** TODO [#B] <<2.3>> The old terms elsewhere :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this, blee-binders/capabilities, bxGenesis/start
+:FOUND: <2026-12-24 Thu>
+:END:
+This panel: Abodes ("between BpoContainers"), Platform Layerings ("Bootstrapping BSO-Platform",
+"BPO-Platform Factory", twice), and the Disposable Platform section (check against the two senses of
+disposable). The capabilities panel (BPO-Platform, twice); bxGenesis/start README.org (BPO-Container);
+the sysChar-Provision panel (Reg-Platform, 5: check against the new definition); the bxeAndBxo panel
+("BxO Container" as a BxE kind, BxCE-Types, its Materialization row and =materializedSysChar.sh=
+against CBM materialization). Code (bisos.cntnr, siteRegistrars: "container" in the old sense) after 2.2.
+----- Results: ------
+<2026-12-24 Thu> This panel's items done in 4.4 (Abodes, Platform Layerings, Disposable Platform); the code
+items are 3.3. Left: the capabilities panel (done in 3.2), bxGenesis/start README.org (BPO-Container), the
+sysChar-Provision panel (Reg-Platform), the bxeAndBxo panel.
+** TODO [#B] <<2.4>> Evolution of a system to a Sited-Platform :me:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+A section that goes through the steps of both paths: generic (Fresh-Debian to RawCbm-Platform) and
+sited (Fresh-Debian to Reg-Platform, Box probed and mapped to the CMDB or registered, KVM Guest given
+its sysChar-BpoId, then the Platform-BPO's CBMs materialized to a Sited-Platform).
+----- Results: ------
+** -
+
+
+* Stage 3: Capabilities and CapabilityQualifiers
+
+<<Stage 3>>
+
+Goal: this panel defines Capability, the CBA/CBS/CBM triad, the CBM tree and CapabilityQualifiers;
+every other source keeps only its own job and points to the panel's anchors.
+
+Where it is now (survey, Claude, 2026-12-24):
+| Source                                     | Holds                                                    | State                                   |
+|--------------------------------------------+----------------------------------------------------------+-----------------------------------------|
+| this panel                                 | fragments: Inceptor/Inception/Induction, Realms, Abodes, | thin; Capability "NOTYET"               |
+|                                            | RawBISOS Capabilities and PALS, links                    |                                         |
+| blee-binders/capabilities panel            | five kinds of capability, bundles in bundles, Abodes     | stale (BPO-Platform, capMater, sys/cap) |
+| bisos.capability README.org                | the triad, its diagram, the verbs                        | current: home of the mechanism          |
+| bisos.capability panel and sub-panels      | cba/cbs/cbm, scs, si, conceptsAndTerminology,            | mostly stale (cbm-process-cbs.cs,       |
+|                                            | materializationLayers                                    | platformBpo/sys/cap)                    |
+| bro_rawBisosPlatform/README.org            | the CBM tree: realms, capability types, leaf, verbs      | contradicts: CBS "inlined" in the leaf, |
+|                                            |                                                          | status in the leaf, cbs_* gated         |
+| bxGenesis/start rawBisosCBMs/README.org    | layering, where a CBM runs, .internal, guarantees,       | current: home of the generic path       |
+|                                            | regression, the catalog                                  | and the catalog                         |
+| skills cbm-authorship, cbm-package-auth... | the triad, realms, types, gate, authoring                | current: authoring only                 |
+Duplicated: the triad (5 places), the realm and capability-type tables and the gate states (3).
+Unrelated taxonomies: the five kinds, the capability types (hereWeb, hereMail, rpyc, induct), and
+conceptsAndTerminology's Collective/Site/Private.
+
+Decided (Mohsen, 2026-12-24):
+- A CapabilityQualifier is a property of the platform; the CBS states which values it applies to and
+  checks them. On a mismatch it reports *CapabilityDisqualified* and stops. (Named CapabilityQualifier,
+  not cbmQualifier: it qualifies the capability wherever it is materialized.)
+- The four CapabilityQualifiers:
+  | Qualifier     | Values                                            | Known by                                | Applies      |
+  |---------------+---------------------------------------------------+-----------------------------------------+--------------|
+  | PlatformModel | pure, Host (kvm), Guest (kvm), container (docker) | detected                                | both paths   |
+  | Abode         | Rim outer, inner, exposed, Service ring, ...      | declared (Platform-BPO)                 | sited only   |
+  | rawBisosType  | common, usageEnv, server, devel                   | declared                                | generic only |
+  | Realm         | collective, ..., site, platform, user             | declared by the leaf's place in the     | both paths   |
+  |               |                                                   | tree; the CBS checks its actual realm   |              |
+  Superseded (Mohsen, 2026-12-25): rawBisosType is deleted; PlatformPurpose (=Purposes=) takes its place,
+  on both paths (2.2 Results).
+- Realm is a customization domain. A capability specified as Collective may actually do Site: the CBS
+  catches that (CapabilityDisqualified). A realm does not forbid anything by itself.
+- The ByStar Realms and the CBM tree's realms stay as they are (pals is not a ByStar Realm).
+- bisos.cntnr is a misnomer now that docker containers are in BISOS, and duplicates: all of it moves to
+  bisos.platform (Models -> PlatformModel, Abodes, Purposes -> rawBisosType, the char-name code), and
+  bisos.cntnr is retired over time.
+
+* Stage 3 TODOs  -- In Progress
+** +
+** TODO [#A] <<3.1>> The panel's Capabilities section :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+One section with anchors: Capability (a complete piece of functionality; bundles in bundles),
+Capability-Taxonomy (the five kinds related to the capability types), CBA, CBS, CBM (one line each,
+mechanism in the bisos.capability README), CBM-Tree (=sys/cbm/<realm>/<capabilityType>/<name>/=, the
+gate, trees in the sysChar-BXO and PALS-BXOs), Capability-Layers (generic base, CapabilityBPO and
+niching later, where a CBM runs for real), CapabilityQualifier (the table of [[Stage 3]]). The existing
+Inceptor/Inception/Induction, PALS and PBSI Materialization sections fold in.
+----- Results: ------
+<2026-12-24 Thu> Written (Claude) in the body of the existing section "BISOS Capabilities -- Inceptors,
+Inception and Induction" (anchor =BISOS-Capability=), so that no dblock had to be generated:
+- A pointer paragraph: the mechanism in the bisos.capability README, the generic path and catalog in
+  rawBisosCBMs/README.org, authoring in the skills.
+- Inline anchors: Capability, Capability-Taxonomy (the five kinds of the capabilities panel, each with its
+  capability type: optional feature and app -> =induct=, service -> =hereWeb= / =rpyc=, web and mail virdom ->
+  =hereWeb= / =hereMail= and PALS; a non-HTTP service such as DHCP has no type yet), CBA, CBS, CBM, CBM-Tree
+  (realm, capability type, the gate, where the trees live), Capability-Layers (generic package, then
+  CapabilityBPO and niching, which also carries a capability's own data), CapabilityQualifier and
+  CapabilityDisqualified (the table of [[Stage 3]]), PlatformModel, Abode, rawBisosType, Realm.
+- Then (Mohsen): Inceptor, Inception and Induction predate CBA/CBS/CBM and are not useful as titles. The
+  Naming Chain is removed; "induct" stays only as the capability type (its CBS inducts software into the
+  platform). The header's =:title= is now "BISOS Capabilities, CBMs and CapabilityQualifiers" (same anchor);
+  its generated heading line still shows the old title until the dblock is regenerated in Blee.
+- The PALS, PBSI, RawBISOS Capabilities and Capability Materialization sections stay where they are
+  (moving them means moving dblocks); a line names them as related.
+Checked: every =[[...]]= in the section resolves to an anchor in the panel. Not viewed in Blee.
+Proposed (Claude): the kind -> capability type mapping is mine, to be confirmed.
+- Then (Mohsen): DHCP, DNS and the like are *self-contained sysd* (scs): non-interdependent systemd
+  entries with their own content. Added as a taxonomy row and a =Self-Contained-Sysd= anchor; it is the
+  earlier "Self Contained Services (scs)" (bisos.capability panel; scs BPOs such as =pmz_dhcpStatic-privA=;
+  bash =scsRealize.sh= and =scsMater*.sh=). Deferred (Mohsen) until site CBMs are taken up: whether scs is
+a CBM capability type, and its directory name (so far the work is on generic CBMs).
+- Then (Mohsen): regenerated the section's dblock in Blee (the heading shows the new title), realigned
+  the table, and saved the panel.
+** TODO [#B] <<3.2>> The other sources point to the panel :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: bisos-pip/capability, bxObjects/bro_rawBisos, bxGenesis/start, blee-binders/capabilities, aiTemplates-DE
+:FOUND: <2026-12-24 Thu>
+:END:
+Each keeps its job: bisos.capability README (mechanism, verbs), rawBisosCBMs README (generic path,
+catalog, regression), the skills (authoring), bro_rawBisosPlatform README (this tree's contents; its
+wrong triad replaced by a pointer). The blee-binders/capabilities panel and the bisos.capability
+sub-panels become pointers once their ideas are in the panel (its "Self Contained Services (scs)"
+section to the =Self-Contained-Sysd= anchor). Later, separately: the bash =scsMater*.sh= tools as CBSs.
+----- Results: ------
+<2026-12-24 Thu> Done (Claude). Links to the panel are =file:...::<anchor>= with the canonical path.
+- bxObjects/bro_rawBisos: =bro_rawBisosPlatform/README.org= --- the CBM section (129 lines, wrong on three
+  points: CBS "inlined" in the leaf, status in the leaf, =cbs_*= gated) replaced by a short one: terms ->
+  the panel; this tree is the generic sysChar-BXO; what is planted here; the correct leaf anatomy (status
+  under =/bisos/var/cbm/=, =cbmBootstrap-sbom.pcs=). Its TOC, the layout line for =pals/=, the airflow
+  paragraph and References fixed to match. =README.org= (umbrella): the two CBM paragraphs corrected
+  (leaves point to CBSs), with the pointer.
+- bxGenesis/start: =rawBisosCBMs/README.org= "What a CBM Is" --- definitions replaced by the pointer and
+  a short summary; kept what the generic path needs (where its leaves are, the status log, rawBisosType).
+- bisos-pip/capability: =README.org= --- pointer for the terms (it keeps the mechanism); the stale example
+  path =/bisos/asc/web/bin/airflow-cbs.pcs= now =airflow-cbs.pcs= in =bisos.airflow=. Panels: =_nodeBase_=
+  (pointer in the overview; its scs section points to =Self-Contained-Sysd=), =conceptsAndTerminology=
+  (pointer; its Collective/Site/Private are realms), =materializationLayers= (pointer; its table marked
+  historical). Pulled one incoming commit first (0.30, setup.py only).
+- blee-binders (repo of =capabilities/=): the capabilities panel's text replaced by the pointer and what
+  moved where (and what is superseded: BPO-Platform, bisos.capMater, =sys/cap=); its empty
+  =conceptsAndTerminology= gets the pointer.
+- bxObjects/aiTemplates-DE: skill =cbm-authorship= --- the pointer, "the panel wins".
+Not changed: the =cbm-package-authorship= skill (authoring only); =cbMater= sub-panels (empty but for
+=cbMater-is-o-tinydns.cs=). Noticed: =cbMater= and =conceptsAndTerminology= exist twice (blee-binders/
+capabilities and bisos.capability's panels); =bro_rawBisosPlatform/sys/cbm/= also holds =devel/=,
+=other/= and an old =facter-cbs-is-np-sysd.cs=, not described anywhere. Links not followed in Blee.
+- Then (Mohsen): keep bisos.capability's sub-panels. In blee-binders, =capabilities/cbMater= and
+  =capabilities/conceptsAndTerminology= are now directory symlinks to
+  =/bisos/git/bxRepos/bisos-pip/capability/py3/panels/bisos.capability/{cbMater,conceptsAndTerminology}=
+  (the panel-link pattern, as =bisos-core/bisos-pip/bisos.capability=). The copies differed only in
+  generated navigation and =ftoProc.sh= boilerplate. Mohsen ran the replacement (the =rm -rf= was blocked
+  by permissions for Claude); Claude verified the links resolve. The capabilities panel's Decedents line
+  still shows the old paths until its dblock is regenerated.
+** TODO [#B] <<3.3>> bisos.cntnr into bisos.platform :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: bisos-pip/cntnr, bisos-pip/platform
+:FOUND: <2026-12-24 Thu>
+:END:
+Move the enums and the char-name code; the CapabilityQualifier enums and their detection (replacing
+the three detectors: capability cbmVerify, lcnt lcntMultiMediaInfo, bsip4 sysChar_lib.sh) go there
+too, pointing to the panel's anchors. Then the users of bisos.cntnr, and its retirement. Follows 2.2.
+Decided (Mohsen, 2026-12-24), after a survey (Claude):
+- The enum initials are stored data (a Platform-BPO is =pmp_<model><abode><purpose>-<nu>=, in the site
+  registrars): every value moves unchanged.
+- =Purposes= is part of a sited platform's registered name: it moves as is. rawBisosType (generic path
+  only) is a new enum beside it (superseded 2026-12-25: deleted, Purposes serves both paths). Likewise =Models= (H, P, V) stays; PlatformModel (detected, richer) is new.
+- Split, to break the two import cycles (cntnr <-> siteRegistrars, cntnr.curFps <-> pals):
+  enums + =PlatformCharName= (was =ContainerCharName=) and =withInitialsName_getDict= -> bisos.platform
+  (=platformCharName.py=, =platformCharName.cs=; depends on bisos.b only); the "this platform" Cmnds
+  (=regName=, =regBpoId=, =locateBox=) -> bisos.siteRegistrars (=platformCharThis.cs=); =curFps= ->
+  bisos.pals. The Plone3 capture Cmnd is dropped.
+- Steps: 1) bisos.platform module; 2) siteRegistrars Cmnds; 3) curFps into pals; 4) bisos.cntnr a
+  re-exporting shim (its .cs keep working); 5) the users (siteRegistrars, pals, bsip4 bash, bisos.full);
+  6) retire bisos.cntnr; 7) after 2.2, the new enums and the CapabilityQualifier checks (PlatformModel;
+  where a generic platform declares its Purpose). Each release
+  (pypiProc.sh) is Mohsen's, between steps.
+----- Results: ------
+<2026-12-24 Thu> Step 1 done (Claude), in bisos-pip/platform (untracked new files):
+- =py3/bisos/platform/platformCharName.py=, from bisos.cntnr's =cntnrCharName.py=: =Models=, =Abodes=,
+  =Purposes=, =Distros= with every value unchanged; =PlatformCharName= (was =ContainerCharName=), its
+  methods =setPlatformCharName_withPath= / =_withInitialsName=, with the old =setContainerCharName_*= names
+  kept as aliases; the dict keys (=containerNu= included) unchanged; Cmnd =withInitialsName_getDict=. The
+  unused imports of bisos.siteRegistrars and bisos.banna dropped: it depends on bisos.b only. Its doc
+  points to the panel and says the values are stored data. The 2024 "move to bisos.containerCharName"
+  TODO removed (this is that move).
+- =py3/bin/platformCharName.cs=, from =cntnrCharName.cs=, csuList =bisos.platform.platformCharName=.
+Tested (the dev tree, via =bisos-pip/namespace= links): the four enums equal bisos.cntnr's member by member;
+=HSS-1001= and a path round trip give the same dict and =pmp_HSS-1001= as =ContainerCharName=;
+=platformCharName.cs -i withInitialsName_getDict PML-1006= prints the same dict as =cntnrCharName.cs=.
+Not done: dblock bodies were copied, not regenerated in Emacs; =platformCharName.cs= is not on PATH until
+=pypiProc.sh= (which also regenerates setup.py's scripts list); no pyflakes here.
+Noticed, unchanged: =setPlatformCharName_withInitialsName= reads one character per initial, so the newer
+two-letter abode initials (=Ro=, =Ri=, =Re=, =Se=, =Si=) cannot be parsed from a name (=initialsName=
+writes them fine). Pre-existing in bisos.cntnr.
+<2026-12-24 Thu> Step 2 done (Claude), in bisos-pip/siteRegistrars (untracked new files):
+- =py3/bisos/siteRegistrars/platformCharThis.py=, from bisos.cntnr's =cntnrCharThis.py=: Cmnds
+  =platformThis_locateBox= (was =cntnrThis_locateBoxInAllCntnrs=), =platformThis_regName=,
+  =platformThis_regBpoId=; it imports =invSiteRegContainer= and =bisos.platform.platformCharName= (unused
+  imports of banna, =invSiteRegContainerConf=, =invSiteRegBox= dropped). A captured example of a command
+  that never existed (=cntnrCharBox.cs=) replaced by =platformCharThis.cs -i platformThis_regBpoId=.
+- =py3/bin/platformCharThis.cs=, csuList =bisos.platform.platformCharName= and
+  =bisos.siteRegistrars.platformCharThis=.
+Tested (dev tree): imports; the menu lists the three Cmnds and =withInitialsName_getDict=. On this host
+=regBpoId= and =regName= fail identically through the old and the new .cs: there is no site registrar SAP
+(=/bisos/var/cs/ro/sap/svcInvSiteRegContainer.cs=), as on any unsited platform. To test on a sited host.
+Not done: dblock bodies copied, not regenerated; not on PATH until =pypiProc.sh=; bisos.siteRegistrars'
+requires does not list bisos.platform yet (step 5, when its own modules move off bisos.cntnr).
+<2026-12-24 Thu> Step 3 done (Claude), narrower than planned, as agreed with Mohsen after a look at
+=curFps.py=: only =baseDirObtain()= was live (its one caller: bisos.pals =baseLiveTargets.py=). The rest was
+broken or unfinished: =hereContainerPlone3ParamCapture= (=icm= never imported), =curCntnr_platformCapture=
+(=facter= import commented out: =NameError=; "NOTYET"), =cntnrBpoId_getFromHostname= (hard-coded
+=VAG-deb11=). Dropped; recording this platform's Platform-BPO id is =platformCharThis.cs -i
+platformThis_regBpoId= (step 2).
+- bisos-pip/pals =baseLiveTargets.py=: new function =curPlatformFpsBaseDir()= (returns
+  =/bisos/cur/cntnr/fps= unchanged: runtime data, the target of =targetModeSet here=); the call uses it;
+  =from bisos.cntnr import curFps= removed. Pulled one incoming commit first (0.21, setup.py only).
+Tested with =invoke= and =deprecated= stubbed: returns the same path as =curFps.baseDirObtain()=, and the
+module no longer references bisos.cntnr.
+Found, not fixed (pre-existing): =baseLiveTargets.py= cannot be imported on this host: =invoke= and
+=deprecated= (from =palsSis.py=) are in neither venv nor in bisos.pals' requires; it also calls
+=fpath.symlinkUpdate= with the =fpath= import commented out. So =palsBaseLiveTargets.cs= does not run here.
+<2026-12-24 Thu> Step 4 done (Claude), bisos-pip/cntnr (3 files, +53 -764):
+- Found by a test (scratchpad): bisos.b dispatches only Cmnd classes it finds in a csuList module's source
+  (=cs/main.py= =classedCmndsDict=, via =inCmnd.cmndList_mainsMethods=), and only direct =cs.Cmnd= subclasses.
+  So =old = new= is not dispatched, nor is =class old(new): pass=; =class old(cs.Cmnd)= that borrows the new
+  class's =cmnd= (and =cmndArgsSpec=, params, =rtInvConstraints=) is. Aliases are used for non-Cmnd names.
+- =cntnrCharName.py=: re-exports =Models=, =Abodes=, =Purposes=, =Distros=; =ContainerCharName = PlatformCharName=;
+  =withInitialsName_getDict= delegates to bisos.platform's. =cntnrCharThis.py=: =cntnrThis_locateBoxInAllCntnrs=,
+  =cntnrThis_regName=, =cntnrThis_regBpoId= delegate to bisos.siteRegistrars' =platformThis_*=. =curFps.py=: only
+  =baseDirObtain()= (same path; not imported from bisos.pals, whose module needs =invoke=). Each says
+  "Deprecated shim"; the menus say which new .cs to use; unused imports dropped. The three .cs unchanged
+  (=cntnrCharActivate.cs= loads no cntnr module).
+Tested (dev trees on PYTHONPATH): the enums and =ContainerCharName= are the new objects; =HSS-1001= gives
+=pmp_HSS-1001=; =cntnrCharName.cs -i withInitialsName_getDict PML-1006= (as =sysCharBoxMaterialize.sh= calls it)
+prints the same dict; =cntnrCharThis.cs -i cntnrThis_regBpoId= (as =sysCharActivate.sh= calls it) runs
+=platformCharThis.py='s code (its traceback: no registrar SAP here, as before); =curFps.baseDirObtain()= same path.
+Release order: bisos.platform and bisos.siteRegistrars (with the new modules) before this bisos.cntnr; its
+requires must then list bisos.platform (through its requires dblock, not setup.py by hand).
+Not changed: =bisos/bpip1/bin/almostJunk/cntnrCurParams.py= still calls =curFps.examples_curFps= (gone).
+<2026-12-25 Fri> The enums split out of =platformCharName.py=, one module each (Mohsen's request; Claude),
+so that CBM applicability checks import only what they need and each is documented on its own:
+=platformModels.py=, =platformAbodes.py=, =platformPurposes.py=, =platformDistros.py= in bisos-pip/platform
+(untracked, like =platformCharName.py=). Each is =pyLibPure= (imports only =enum=), its members and values
+copied unchanged, its Description pointing to its panel anchor and saying what is stored (the
+initial, and the member name: file-params =model=, =abode=, =function=). =platformCharName.py= keeps
+=PlatformCharName= and =withInitialsName_getDict= and re-exports the four enums, so =bisos.cntnr= and the
+site registrars need no change. Dblocks of the new files regenerated in Blee. Panel: Platform-Character's
+"Realized in", the Purposes "Defined in" line, and the Platform entry name the modules.
+Tested (dev tree, via the =bisos-pip/namespace= link): each enum equals the pre-split one member by member,
+=platformCharName= and =bisos.cntnr= re-export the same objects, the four modules load with no other bisos
+module, =pmp_HSS-1001= round trips, =platformCharName.cs= and =cntnrCharName.cs= =-i withInitialsName_getDict
+PML-1006= print the same dict; =py_compile= of all five. Not done: no pyflakes here; =pypiProc.sh= (Mohsen).
+** -
+
+
+* Stage 4: Panel Evolution --- Concepts Introduced Here, Pointing Out
+
+<<Stage 4>>
+
+Goal (Mohsen, 2026-12-24): this panel is where concepts are introduced. Each points to the bisos-pip
+packages that realize it and to the panels that cover it in depth, and shows the =bashRun= commands that
+reveal how this platform is configured.
+
+Entry format:
+: ** /<<Anchor>>::/ definition
+:    - Formerly :: old names           - Realized in :: bisos-pip package(s), with their panels
+:    - See :: other panels             - On this platform :: [[bashRun:<cmd>][$label]] | ...
+"On this platform" commands are read-only (they show state; acting commands stay in the package panels
+and CBM leaves, linked), verified to run before they go in (or marked, e.g. "sited platforms only"), and
+gaps are said (no "what am I" command until 2.2 / 3.3 step 7).
+
+Assessment (Claude, 2026-12-24) --- missing: a glossary; Sites (BISOS-Site, Site BPO, CMDB, registrar);
+Abode definitions (each rim and ring, its initial, old -> new names); PlatformModel values and Purposes vs
+rawBisosType (2.2); what each Realm is; the BxE life cycle; seeds, planting and niching; where each term is
+realized in code; a deprecated-terms table. Thin or stale: the nine empty Universal BISOS headings, PyCS,
+Realms, Disposable Platform, Platform Layerings, the two Environment Layerings, Abodes, the PBS/PBSI pair
+(same heading, duplicate =<<pbs>>=), PAAI, PALS. A second source inside this node: the older
+=modelAndTerminology/modelAndTerminology= panel (BxP, BCP "container platform", bxoContainer-*, platformType,
+ICM terms) and =universalBisos/= (BISOS types table).
+
+* Stage 4 TODOs  -- In Progress
+** +
+** TODO [#A] <<4.1>> Entry format and glossary :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+Apply the entry format of [[Stage 4]] (Formerly, Realized in, See, On this platform), section by section,
+starting with one section to see how it reads; a glossary section (term, anchor, one line).
+----- Results: ------
+<2026-12-24 Thu> Sample section done (Claude), with 4.8's commands for it: the Platforms entries (Platform,
+sysChar-BXO, Raw-Platform, RawCbm-Platform, Reg-Platform, Sited-Platform, Platform-BPO, Host/Guest/Pure) got
+"Realized in" (linked package panels: bisos.capability, bisos.pals, bisos.siteRegistrars; bisos.platform has
+no panel yet, named only), "See" (bro_rawBisosPlatform README, bxeAndBxo panel, bxGenesis/start README),
+"Formerly" (Sited-Platform: BPO-Container, BPO-Platform, BCP) and "On this platform". =panelCheck.py=: no
+broken link, every command resolves. Mohsen asked why none of this was there: 4.4 and 4.7 had been done,
+4.1 and 4.8 not, and the summaries did not say so plainly.
+Then the other sections (Claude): BXO types (bisos.bpo panel, bxeAndBxo panel), Realms (the gatherer tree and
+the CBM tree's first level), Capabilities (CBS, CBM-Tree, Capability-Layers, CapabilityQualifier), Abodes,
+PBS, PALS (bisos.pals panel). Where no command exists it says so: Abode (none on an unsited platform; on a
+sited one, the second initial of its Platform-BPO id), rawBisosType (not declared anywhere yet), PlatformModel
+(=systemd-detect-virt= as a hint until 2.2), PBSI (none here), PAAI (none).
+Glossary: a new section after the Overview (anchor =Glossary=), a table of the 33 terms, each linked to its
+definition with one line; its heading generated in Blee (that dblock alone).
+=panelCheck.py=: 40 anchors, no broken link, every command resolves (only the top controls' line remains).
+Not done: Sites (4.2), Realms' and BxE's definitions (4.3), the empty Universal BISOS headings.
+<2026-12-25 Fri> PyCS Framework section (Mohsen: links to bisos.b and the existing panels): a line on bisos.b as the
+PyCS-Foundation; Realized in: the bisos.b panel, its README, and its sub-panels bisos.b.cs (CSMU types, params,
+services, seeds and niching), bisos.b.b_io, fileCmndParams, evolution; See: the bisos-core PyCsFwrk node and its
+pycsFwrkLayerings, pycsPkgTypes, pythonDev, bisos-pip-packaging, pypiProc, csPlayers (with bisos.csPlayer), rpyc, and
+BashIcmFwrk. The empty sub-panels (metaROSE, GIPCS, RO-Invofier, PyGit's) not linked. On this platform, each run
+here: =pip show bisos.b= (0.43), the =.cs= on PATH (223), the seeds (=-seed.cs=, 15), =pipPkgsStatus.cs -i pkgsStatus=.
+=panelCheck.py=: no broken link; widest visible line 93.
+<2026-12-25 Fri> Platform Evolution section (Mohsen: an overview, pointing to the details; fold the Layerings in;
+show the kinds of platform and point to bisos/raw/rebuild). New section before "System, Platform, BpoHolder"
+(=<<Platform-Evolution>>=): the two paths; a stage table; the same stages by Box, KVM guest and container, with what
+does each (=raw-bisos.sh=, =rawBuild*.cs=, =sysCbmManage.cs=, =siteBoxAssign.sh=, =siteContainerAssign.sh=,
+=sysCharRealize.sh=, =sysCharBoxMaterialize.sh=, =sysCharGuestMaterialize.sh=; all found here but =raw-bisos.sh=,
+which is fetched); the sited path's prerequisites A-E (the old "BISOS Platform Layerings" section, removed); See:
+the bxGenesis/start, bisos/raw/rebuild, rawBisosCBMs and bro_rawBisosPlatform READMEs; Panels: rawBisos,
+hardwareBox, kvmHosting, siteGenesis, registrations, bisos.siteRegistrars, sysChar, sysChar-Provision; On this
+platform: sysChar-BXO, virt, CBM gates (run here). A Glossary row. Heading generated in Blee (that dblock).
+=panelCheck.py=: no broken link; the section within 105.
+Found stale in bxGenesis/start README: =sysCharDeploy.sh= (not on PATH) and =bisos-core/bootstrap/provisionSelections/
+kvmHosting= (it is =sysChar/provisionSelections/kvmHosting=). Its "An Overview of BISOS Directories and Accounts"
+is also input for bisosDirStructure (4.9).
+** TODO [#B] <<4.2>> Sites and Abodes :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+BISOS-Site, Site BPO, CMDB and registrar, Sited-Blee-Environment; each Abode (rims and rings) with its
+initial, and the old -> new names (Mobile -> Rim_outer, ...).
+----- Results: ------
+<2026-12-25 Fri> Abodes, first part (Claude). Sources found: document 120033, section 17.7, Figure 17.4 (printed
+pp. 217-218; PDF pp. 247-248) --- older, used but not primary (Mohsen); siteRegistrars' siteRegContainer panel (old
+-> new table, "to be renamed based on figure in the book"); the bisos-core sysChar panel; bxeAndBxo/bxce (the old
+meanings); =bisos.platform= =Abodes=; siteRegistrars' siteRegNets (abode -> networks). Nothing in bxGenesis.
+Written in the Abodes section: a figure placeholder (Mohsen adds the image later), Edge (=<<Abode-Edge>>=), the
+three Rims (=<<Rims>>=: book, panel and code agree), Auto (=<<Abode-Auto>>=, Mohsen's definition: a laptop using
+Debian's machinery across network environments), the PAAI & PALS and AAS segments, Source; Rings (=<<Rings>>=)
+marked not settled. Four Glossary rows. =panelCheck.py=: no broken link; the section within 105.
+To decide (conflicts): the Rings; initials; the Public Rim; Auto vs Outer Rim; the sysChar panel's Auto.
+Decided (Mohsen, 2026-12-25): 1) the book's four Rings are informational; for the abstractions they are one, the
+Public Rings (on the public Internet); 2) initials: later (with the code's =Svc=, =Svc_interior= and the
+one-character parsing bug); 3) "Public Rim" dropped; 4) Auto, Outer Rim and roaming devices are the same.
+Applied: Outer Rim takes Auto (=<<Abode-Auto>>= and its Glossary row removed), Rings rewritten as Public Rings, the
+Public Rim parenthetical removed, the CapabilityQualifier table's Abode values. Still to do: the sysChar panel's
+Auto ("Generic-Guest"), the siteRegistrars table ("Outter", the book note), and the code (=Auto= and =Rim_outer=
+are one; Perim's =Perim= initial), after the initials are decided.
+** TODO [#B] <<4.3>> Realms, BxE life cycle, seeds and niching :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+What each ByStar Realm is, and the CBM tree's realms; Registration -> Realization -> Activation ->
+Materialization (pointing to the bxeAndBxo panel); =.cs= =.pcs= =.spcs= =.ncs= =.rncs= and niching.
+From =baseDirs/districtBaseDirs= (moved here 2026-12-25): "This panel should be renamed to ByStar-Realms";
+"ByStar Regions are ByStar-Realms and we have realm gatherers".
+Its content, kept here when that panel was deleted: "ByStar Regions:
+BxDE-BxCollective/Country-BxDistrict-BxSite-BxPlatform-BxUser"; "Example: CountryBxDistrict being LibreCenter can
+provide mountable file systems."
+----- Results: ------
+** TODO [#A] <<4.4>> Consolidation :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+Merge the PBS/PBSI pair (and its duplicate anchor); fold "Capability Materialization" and "RawBISOS
+Capabilities and PALS" into the Capabilities section; Platform Layerings, Disposable Platform and Abodes in
+the new terms (this absorbs 2.3's items for this panel); the empty Universal BISOS headings.
+----- Results: ------
+<2026-12-24 Thu> Done (Claude), but for the empty Universal BISOS headings (they need content: 4.1, 4.3).
+- "RawBISOS Capabilities and PALS" and "Capability Materialization" folded into the Capabilities section
+  (a "Realized in" line: bisos.capability's panel, its materializationLayers marked historical; "the generic
+  trees": =sys/cbm/=, =sys/pals/= --- formerly =palsList= ---, =bro_rawBisosPals/=, a planned
+  =bro_rawBisos_pbsi-00=), then both sections removed whole (header and body).
+- Disposable Platform: the two senses of disposable; Platform-BXO -> Platform-BPO (a KVM Guest's
+  sysChar-BpoId at materialization); the CBM tree step names =sysCbmManage.cs -i fullyMaterialize= for the
+  generic path. Its tools were checked: =capMaterializationDispatch.cs=, =cbm-materialize-cbs.cs= exist.
+- Platform Layerings: Raw-Platform (formerly BSO-Platform), Site Construction (RimsCreation), Sited-Platform
+  Factory (formerly BPO-Platform Factory), Virtualized (KVM Guest) Sited-Platform Factory.
+- Abodes: "between BpoContainers" -> "between Sited-Platforms".
+- PBS/PBSI: the PBS section keeps the service concepts and points to [[pbsi]]; the PBSI section holds the
+  repos, BPO and account once; =[[PAAI]]= -> =[[paai]]=.
+Then (Claude, as Mohsen asked: "you should be able to run the dblocks yourself"): regenerated through the
+session's Blee (=emacsclient=, the buffer reverted, its mode's dblock regexp, update, save). The PBSI section
+now has its own heading and =<<pbsi>>=; =panelCheck.py= reports only the top controls' =lpCurrentsAdmin.sh=.
+That was a whole-buffer update: it also refreshed the navigation (Decedents/Siblings now list
+=.aiActivity.cs= and =.claude=), the logo line (=privateRedHand=, "Unknown--"), "This File" (now
+=//bisos/panels/...=, the path the buffer was visited by), footers, trailing spaces --- Blee's current
+templates, kept. Also the capabilities panel (blee-binders): its =terseTreeNavigator= alone regenerated
+(opened in Blee by its panel path, saved, closed): Decedents now shows the linked =cbMater= and
+=conceptsAndTerminology=.
+Skills improved (bxObjects/aiTemplates-DE, public): =blee-panel-authorship= (regenerate yourself; prefer one
+dblock; what a whole-buffer update also changes), =bs-blee-emacs-server= (panel dblocks in its description;
+=find-buffer-visiting=, not =get-file-buffer=; the session's =emacs== is the agreement; a verified one-dblock
+recipe, and for a file not open there), =dblock-authoring= (the same agreement; one dblock), and the
+blee-panels =AI-Activity.org= (Claude regenerates). A memory: regenerate dblocks yourself.
+** TODO [#B] <<4.5>> Absorb and retire the two sub-panels :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+=modelAndTerminology/modelAndTerminology= and =universalBisos/=: carry over what is still true (ICM
+terminology, BxE rules, the BISOS types table as input to rawBisosType and Purposes), then mark them
+historical or link them away.
+----- Results: ------
+** TODO [#B] <<4.6>> Deprecated and renamed terms :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+One table: BPO-Container / BCP / BPO-Platform -> Sited-Platform; BSO-Platform -> Raw-Platform; bisos.cntnr /
+ContainerCharName -> bisos.platform / PlatformCharName; capMater, =sys/cap= -> bisos.capability, =sys/cbm=;
+Inceptor (removed); Self Contained Services -> Self-Contained-Sysd; ...
+----- Results: ------
+** TODO [#A] <<4.7>> The panel check :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+A command that lists the anchors and reports duplicate anchors, broken =[[...]]= links (internal, and
+=file:...::anchor=), and =bashRun:= commands not on PATH.
+----- Results: ------
+<2026-12-24 Thu> Done (Claude): =panelCheck.py= in this node (standalone, read-only; any panel or org file as
+argument, default this panel; =--anchors= lists them; exit 1 when it reports). It reports duplicate anchors;
+internal =[[x]]= links with no =<<x>>= (and those matching only ignoring case); =file:= links whose file, or
+=::anchor=, is missing; commands of =bashRun:=, =bashRunHere:= and =lsip-local-run-command= links not on PATH
+nor an alias/function of the interactive bash (a panel click runs in one: =lsf= is an alias). Findings inside
+a generated dblock body are labelled with the dblock (to fix at its writer). Headline links (=[[#id]]=,
+=[[*Heading]]=, toc-org) are not checked.
+First run on this panel: the duplicate =<<pbs>>=, =[[PAAI]]= vs =<<paai>>= (fixed in 4.4), and
+=lpCurrentsAdmin.sh= in =blee:bxPanel:topPanelControls= --- missing on this host, and written into every panel.
+Also run on the 3.2 files: their =file:...::anchor= links into this panel all resolve.
+Later: it could move to shared tooling (Blee or the blee-panels activity) and be offered as a =bashRun= link.
+** TODO [#B] <<4.8>> "On this platform" commands :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-24 Thu>
+:END:
+For each section, find the read-only commands that show this platform's configuration, run them here, and
+add those that work (marking the ones that apply only on sited platforms).
+----- Results: ------
+<2026-12-24 Thu> Platforms section (Claude). Run on this host before going in, all read-only:
+=platformBasesUpdate.cs -i platformBase obtain | xargs realpath= (-> bro_rawBisosPlatform: the generic
+sysChar-BXO), =... siteBase obtain=, =systemd-detect-virt= (=docker=: this host is a rawBisos materialization),
+=hostnamectl=, =grep -H . /bisos/platform/sys/cbm/collective/*/*/cbmProc.control= (22 leaves' gates),
+=palsOfSys.cs -i palsList=. =cntnrCharThis.cs -i cntnrThis_regBpoId= is marked "sited platforms only" (here:
+no registrar SAP) and to become =platformCharThis.cs -i platformThis_regBpoId= after the 3.3 releases.
+Rejected: =virt-what= (root only); =ftoBranchProc.spcs -i fto_forwardToLeaves= from a link (it ran the one on
+PATH, not the branch's); =sysCbmManage.cs -i fullyVerify= (writes a report, heavy).
+Then the other sections, each run here first: =ls /bxo /bxo/iso=, =ls -l ~/bpos=, =ls /bisos/git/bxRepos/bisos/gatherer=,
+=ls /bisos/platform/sys/cbm=, =compgen -c | grep -e '-cbs\.pcs$' | sort -u= (22 CBSs on PATH), =ls /bisos/var/cbm=,
+=webSitesEnabled.cs -i sitesList= and =-i verify= (12 of 12 =.internal= sites answer), =palsOfSys.cs -i palsList=,
+=palsHereInfo.cs -i palsHereList=. Found for Sites (4.2): =sitesManage.cs -i sitesInfo= (=/bisos/site= ->
+=bro_rawBisosSite=, the generic site).
+** TODO [#A] <<4.9>> The directory structure: =bisosDirStructure= sub-panel :aiAndMe:
+:PROPERTIES:
+:ORIGIN: Mohsen
+:REPO: this
+:FOUND: <2026-12-25 Fri>
+:END:
+In place of the nine empty Universal BISOS headings: a sub-panel =modelAndTerminology/bisosDirStructure=
+that explains =/bisos=, =/bxo=, =/de= and =~/bpos=, and a short section of the main panel pointing to it.
+Mohsen (2026-12-25): =/de/<ecosystem>= hosts content of digital ecosystems other than BISOS (e.g.
+=/de/bankOfAmerica=; =/de/example= with =/bisos/git/bxRepos/bxexamples/projsSelector=); =/de/sys= is the home
+base of this system's data (=/de/sys/lcnt=); =/de/run= the runtime base of its facilities; =/de/bx= and
+=/de/bxo= are obsolete; =r3= matches the bisos3 release; =auth/so=, =auth/io= (the old BxIso panel) were
+failed experiments, to be deleted. Then clean up =bisos-core/baseDirs= (Mohsen, 2026-12-25: a cleanup, not a
+retirement: delete what is out of date or duplicated here; keep =/dd=, =/uniform=, the privacy scopes and NFS,
+used on some desktops over NFS).
+----- Results: ------
+<2026-12-25 Fri> Sub-panel and main-panel section done (Claude):
+- Found first: the layout is code, =bisos.common='s =bxpBaseDir.py= (=pbdDict_bisosRoot=, =pbdDict_bxoRoot= --- which
+  comments iso "Information Objects", fiso "Foreign Information Objects", usg "Base for usage accounts" ---,
+  =pbdDict_deRunRoot=; =baseDirBisos.py= is a near copy), run by =bx-bases=; =~/bpos= is =bisos.usgAcct='s. The older
+  docs: the =bisos-core/baseDirs= panels (2020--2024, mostly empty; =/bisos/core/bxo=, =bsr=, =bx3= never or no longer
+  exist) and an LCNT clip the code cites, =bisosBasesInstall.tex=, not on this host.
+- New =bisosDirStructure/= (skeleton files from =universalBisos/=; the scripts' seed-spec dblocks regenerated in Blee
+  for their own path): Overview, The Roots At a Glance, =/bisos= (and =/bisos/var=), =/bxo=, =~/bpos=, =/de= (with
+  projsSelector's =/de/example=), Obsolete and Never Realized (=/de/bx=, =/de/bxo=, =auth/so=, =auth/io=, =/bxo/r3/so=
+  and =fso=, =/bisos/ase=, =/bisos/ce=, ...). Its dblocks generated in Blee (new file: whole buffer).
+- Main panel: the nine Universal BISOS headings replaced by one section, "Where Things Live" (=<<Dir-Structure>>=): the
+  four roots, and a table mapping each former heading to where it lives; a Glossary row. Regenerated in Blee: that
+  dblock and the navigator (Decedents now lists =bisosDirStructure=). The level-1 heading and its conviviality text kept.
+- Commands, run here first (read-only): =ls -l /bisos /bxo /de ~/bpos= and the per-root =ls=;
+  =bx-bases -i pbdVerify --baseDir=<root> --pbdName=<bisosRoot|bxoRoot|deRunRoot> all= (=pbdVerify= only reads; on an
+  =auth= host it calls =/bisos/git/bxRepos= "wrong", expecting =anon=; it also alerts on a missing
+  =~/bpos/usageEnvs/bisosDev/...= here). =pbdShow= not used: it shows =/bisos= as the root of every set.
+=panelCheck.py=: both panels, no broken link, every command resolves (only the top controls' line).
+Then (Mohsen: tables too wide, lines to about 105): the sub-panel's tables made link-free (concept links in lines
+under them) and aligned in Blee; widest visible line 95 (Blee hides the === markers and link targets). The main
+panel's "Where Things Live" table the same way (104); the rest of that panel still has about 110 lines over 105.
+Not done: the "Autonomous services" row maps the former =/bisos/ase= heading to PALS and PBS (to confirm); the meaning
+of =fiso= today.
+Then: =/dd= and =/uniform= added to the roots table, pointing to =baseDirs/uniformBaseDirs=; the Obsolete
+section says =baseDirs= is cleaned up, not retired.
+Then the =baseDirs= cleanup, as agreed (Mohsen: tools not in bxRepos keep their buttons, marked so); each panel
+regenerated or reverted in Blee, tables aligned there, widest visible line 101:
+- =uniformBaseDirs=: kept and tidied into sections --- Privacy Scopes =[0-17]=, Information Taxonomy, Labels Within a
+  Scope, Content Types, =/dd=, =/uniform= (current/archive/backup table), Site NFS. Deleted: the IIM control
+  =file-insert= dblock (its file is gone), the BxO/BxU/hss tool names (gone), the BISOS/BLEE/BSIF bases stubs
+  (=bx-bases-blee.py=, =/bisos/bsif= gone), =/opt/public/osmt= links (now bsip4's =commonPlatformBaseDirs.libSh=).
+  =sitePlatformBaseDirs.sh=, =bystarPlatformBaseDirs.sh=, =charNfsDaemonAdmin.sh=, =lcaNfsClientManage.sh=: "not in
+  bxRepos".
+- =bisosBaseDirs=: now creating and checking the bases: =bx-bases= intro (=bxpBaseDir.py=, py3), =pbdShow= (4 sets),
+  =pbdVerify= (3, new), =pbdUpdate= (bleeRoot); =/bxo= and =/de= point to bisosDirStructure and keep their notes
+  (the =/bpo= TODO; "=/de/site/= --- what uniform used to be"). Deleted: the =/bisos= structure (in bisosDirStructure;
+  bsip, dist, py2 venv, =/bisos/core/bxo=, =bsr=: obsolete), =bx-platformInfoManage.py= (gone), the py2 file intro,
+  the provisioning link (its panel is gone), the =/bisos/git= section (=bisosGitRepoBases= has it).
+- =bisosGitRepoBases=: the provisioning link and =bx-platformInfoManage.py= removed; =bxRepos= may be anon or auth.
+- =BxIso=: only =auth/so= and =auth/io= removed (and the dead =bisoBaseDirs.sh= link); the rest kept, with a pointer.
+- =BxU=, =siteBaseDirs=, =_nodeBase_=: "Overview Comes Here" replaced (pointers; the node lists its leaves).
+- =districtBaseDirs=: its two rename TODOs moved to [[4.3]].
+=panelCheck.py= on all eight: no broken link; only the five =sitePlatformBaseDirs.sh= buttons (marked).
+Then (Mohsen): =/de/site= is the site's base (what =/uniform= used to be); =ln -s /de/site /uniform= is the
+interim. Recorded in bisosDirStructure (roots and =/de= tables), =uniformBaseDirs= (overview, section title,
+=ls -l /de/site /uniform=) and =bisosBaseDirs= (its =/de= note).
+Then (Mohsen): the sub-panels =BxU= and =BxIso= deleted by Mohsen; =siteBaseDirs= and =districtBaseDirs= by
+Claude, as asked (=districtBaseDirs='s Regions line and example kept in [[4.3]]). =baseDirs= now: the node,
+=bisosBaseDirs=, =bisosGitRepoBases=, =uniformBaseDirs=; their navigators regenerated in Blee, the node's
+overview updated.
+Then (Mohsen: yes) bxGenesis/start =README.org= compared and fixed: its "An Overview of BISOS Directories and
+Accounts" agrees with bisosDirStructure on =/bisos= (git, venv, pipx, blee, core), =/bxo= and =/de= (it has only
+other ecosystems; no =/de/sys=, =/de/run=), and lacks =~/bpos=, =/dd=, =/de/site=. It adds the accounts, checked
+here (=bisos= 2000, group 2222, home =/bisos/groupAcct=; =bystar= 1000; =bxisoDelimiter= 1000000, home
+=/bxo/iso/bxisoDelimiter=): bisosDirStructure got an Accounts section (=<<Dir-Accounts>>=, generated in Blee), and its
+=groupAcct= and =iso= rows were corrected. In the README (repo bxGenesis/start): =sysCharDeploy.sh= ->
+=sysCharBoxDeploy.sh= (same =bisosBasePlatform_siteSetup= verb) and, for VM images, =sysCharGuestMaterialize.sh=
+(as bisos/raw/rebuild does; =sysCharGuestDeploy.sh= is a stub); the kvmHosting panel path. The Platform Evolution
+section names =sysCharBoxDeploy.sh=. Still naming =sysCharDeploy.sh=: bsip4's =unsitedBisosDeploy.sh= examples.
+Then (Mohsen): the README's =/de= now has =/de/sys= and =/de/run=; =bystar='s home is =/bxo/usg/bystar= on a Box and
+=/home/bystar= in a docker container (Mohsen) --- in the README, the Accounts table (its Home column), and the main
+panel's "Where Things Live", which now names the accounts and points to bisosDirStructure's Accounts.
+** -
+
+
+# Local Variables:
+# eval: (setq-local toc-org-max-depth 4)
+# eval: (setq-local org-log-done 'time)
+# End:

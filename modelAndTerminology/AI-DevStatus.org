@@ -1,0 +1,80 @@
+#+title: Development Status & Continuation Handoff
+#+TAGS: me(m) ai(a)
+
+# Provenance (installed once by aiActivity.cs --- not regenerated):
+#   Date:      2026-12-24T05:19:04+00:00
+#   User:      bystar
+#   Templates: /bisos/git/auth/bxRepos/bxObjects/aiActivityTemplates
+#   Command:   /bisos/venv/py3/devbin/aiActivity.cs -i initiateSub --activity=blee-panels
+
+This file is a working-state handoff so development can continue on another
+machine (which has this repo but NOT the developer's =~=). It captures the
+architecture, what works, what is untested and the design decisions made so far.
+
+This file is to be maintained by Claude. When a release is being made, claude should be
+prompted to update this document.
+
+Companion docs: [[file:AI-Activity.org][AI-Activity.org]] (agent guidance / layering), [[file:AI-WorkPlan.org][AI-WorkPlan.org]] (the TODOs and
+their Results, the detail behind this summary).
+
+* Current State
+  <2026-12-25 Fri> =_nodeBase_/fullUsagePanel-en.org= is the single source of truth for the platform model
+  and its terms (Stage 2); code and other documents point to its anchors. A sub-activity of
+  blee-binders/bisos-core (activity blee-panels), worked from sessions rooted elsewhere (foreign to them).
+  Stages 2, 3 and 4 have Results on every TODO but 2.4 (Mohsen's) and 4.3; none is marked DONE.
+
+* Architecture
+  - =_nodeBase_/fullUsagePanel-en.org= :: the panel: Glossary; Platform Evolution and
+    =Platform-Construction= (three kinds: Generic-Public, the BSO bro_rawBisosPlatform, cid =GAG-raw_=;
+    Generic-Sited, a shared pmp_ BPO used as a BSO; Specific-Sited); System/Platform terms (Raw-, RawCbm-,
+    Reg-, Sited-Platform, Platform-BPO, sysChar-BXO); =Platform-Character= (Models, Abodes, Purposes,
+    Distros, with seven open items); Capabilities and CapabilityQualifiers; Realms, Abodes, PALS, PBS.
+  - =bisosDirStructure/= :: the sub-panel on =/bisos=, =/bxo=, =~/bpos=, =/de= (4.9); the =baseDirs=
+    sub-panels BxIso, BxU, siteBaseDirs and districtBaseDirs were deleted (Mohsen) and folded in.
+  - =panelCheck.py= :: a read-only check of any panel: duplicate anchors, dangling =[[...]]=, commands
+    of =bashRun:= links not on PATH (4.7).
+  - The code the panel points to :: bisos.platform: =platformModels=, =platformAbodes=, =platformPurposes=,
+    =platformDistros= (one module per enum, 3.3), =platformCharName=, and =platformBxo= (the
+    Platform-BXO's character, read through =/bisos/platform=; =conveyUpdate=).
+
+* What Works
+  - panelCheck on the panel: only the generated =lpCurrentsAdmin.sh= and =platformBxo.cs= (not on PATH
+    until bisos.platform is reinstalled) are reported. Visible width of the edited lines within 105.
+  - With =PYTHONPATH= at bisos.platform's =py3=: the enums equal the pre-split ones; =GAG-raw_= parses
+    back; =platformBxo.cs -i charReport= on this docker Raw-Platform: 10 PASS, 1 WARN (profile guessed:
+    no dockerProc channel here); =conveyUpdate= writes =/bisos/var/bpoId/bro_rawBisosPlatform/sysCharConveyInfo=.
+
+* What Is Untested
+  - A sited platform (no pmp_ here): =platformBxo= on a Generic-Sited or Specific-Sited Platform-BPO.
+  - dockerProc's channel (=~bystar/fromDockerProc/raw-bisos.fps=) in a real container: only its bash
+    against a scratch directory; dockerProc refuses to run inside a container.
+  - The installed copies: bisos.platform and bisos.dockerProc need =pypiProc.sh= and a release; the raw
+    build's =conveyUpdate= line (bsip4 =bsipProvision.sh=) is guarded until then.
+
+* Key Design Decisions
+  - The panel is the one source of truth (Stage 2); terms are defined once and linked by anchor.
+  - Platform construction is always through a Platform-BXO, and every kind has a pmp_ BPO's layout; the
+    open values of =GAG-raw_= are =detected= and conveyed per host into =var/sysCharConveyInfo=
+    (2026-12-25, 2.2). Purpose of Generic-Public is fixed at Generic; =Models.Generic= (G) was added.
+  - No =/bisos/var/bpoId/sysChar.fp= on Generic-Public; readers are Python (=platformBxo=), out of bash.
+  - rawBisosType deleted: it overlapped PlatformPurpose (common = Generic, usageEnv = LinuxU).
+  - bro_dockerfiles' profile names (confined, privileged, rootless-sysd) are used, not docker.priv etc.
+  - =/bisos/admin/sysChar=: =generics= is only a list of generic classes; =siteGenesis= is stale.
+
+* Records Outside This Repo
+  - bisos-pip/platform: the enum modules, =platformCharName=, =platformBxo= (=py3/bisos/platform/=, =py3/bin/=),
+    its README.
+  - bxObjects/bro_rawBisos: =bro_rawBisosPlatform/GAG-raw_/=, =sysChar/=, the =var= link, its README.
+  - bisos-pip/dockerProc: =containerProc_exec_conveyFromDockerProc= (the fromDockerProc channel), README;
+    bxObjects/bro_dockerfiles: README.
+  - bisos/bsip4: =bin/bsipProvision.sh= (=platformBxo.cs -i conveyUpdate=).
+  - bxGenesis/start: =rawBisosCBMs/README.org= (PlatformPurpose in place of rawBisosType).
+  - bisos-pip/cntnr, bisos-pip/siteRegistrars (=platformCharThis=), bisos-pip/pals (=baseLiveTargets.py=): 3.3;
+    bisos-pip/capability (README and panels point here): 3.2.
+  - Skills (bxObjects/aiTemplates-DE): writing-cs-commands, dblock-authoring, comeega-authorship (2026-12-25).
+
+
+
+# Local Variables:
+# eval: (setq-local toc-org-max-depth 4)
+# End:

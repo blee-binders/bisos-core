@@ -1,25 +1,18 @@
 #!/bin/bash
 
-####+BEGIN: bx:bash:top-of-file :vc "cvs" partof: "bystar" :copyleft "halaal+minimal"
-### Args: :control "enabled|disabled|hide|release|fVar"  :vc "cvs|git|nil" :partof "bystar|nil" :copyleft "halaal+minimal|halaal+brief|nil"
-typeset RcsId="$Id: dblock-iim-bash.el,v 1.4 2017-02-08 06:42:32 lsipusr Exp $"
-# *CopyLeft*
-__copying__="
-* Libre-Halaal Software"
-#  This is part of ByStar Libre Services. http://www.by-star.net
-#  This is a Halaal Poly-Existential. See http://www.freeprotocols.org
+####+BEGIN: bx:dblock:bash:top-of-file :vc "cvs" partof: "bystar" :copyleft "halaal+minimal"
 
 ####+END:
 
-####+BEGIN: bx:bsip:bash:seed-spec :types "seedBleePanelProc.sh"
+####+BEGIN: bx:dblock:lsip:bash:seed-spec :types "seedBleePanelProc.sh"
 SEED="
-*  /[dblock]/ /Seed/ :: [[file:/bisos/core/bsip/bin/seedBleePanelProc.sh]] |
+*  /[dblock]/ /Seed/ :: [[file:/opt/public/osmt/bin/seedBleePanelProc.sh]] | 
 "
 FILE="
-*  /This File/ :: /bisos/panels/bisos-core/baseDirs/siteBaseDirs/bleePanelProc.sh
+*  /This File/ :: /bisos/panels/bisos-core/modelAndTerminology/bisosDirStructure/bleePanelProc.sh 
 "
 if [ "${loadFiles}" == "" ] ; then
-    /bisos/core/bsip/bin/seedBleePanelProc.sh -l $0 "$@"
+    /bisos/core/lcnt/bin/seedBleePanelProc.sh -l $0 "$@" 
     exit $?
 fi
 ####+END:

@@ -10,8 +10,8 @@
 **  RipGrep:: [[elisp:(rg-menu)][rg-menu]] ||
 **  [[elisp:(bap:magit:bisos:current-bpo-repos/visit)][BPO-Repos-Magit]] ||
 **  [[elisp:(blee:buf:re-major-mode)][Re-Major-Mode]] ||  [[elisp:(org-dblock-update-buffer-bx)][Update Buf Dblocks]] || [[elisp:(org-dblock-bx-blank-buffer)][Blank Buf Dblocks]] || [[elisp:(bx:panel:variablesShow)][bx:panel:variablesShow]]
-**  [[elisp:(blee:menu-sel:comeega:maintenance:popupMenu)][||Maintenance]]
-**  This File :: *= /bisos/panels/bisos-core/modelAndTerminology/_nodeBase_/fullUsagePanel-en.org =*
+**  [[elisp:(blee:menu-sel:comeega:maintenance:popupMenu)][||Maintenance]] 
+**  This File :: *= //bisos/panels/bisos-core/modelAndTerminology/_nodeBase_/fullUsagePanel-en.org =* 
 * /file-truename:/  /bisos/git/auth/bxRepos/blee-binders/bisos-core/modelAndTerminology/_nodeBase_/fullUsagePanel-en.org
 *  [[elisp:(org-cycle)][|#Select|]]  :: (Results: [[elisp:(blee:bnsm:results-here)][Here]] | [[elisp:(blee:bnsm:results-split-below)][Below]] | [[elisp:(blee:bnsm:results-split-right)][Right]] | [[elisp:(blee:bnsm:results-other)][Other]] | [[elisp:(blee:bnsm:results-popup)][Popup]]) (Select:  [[elisp:(lsip-local-run-command "lpCurrentsAdmin.sh -i currentsGetThenShow")][Show Currents]]  [[elisp:(lsip-local-run-command "lpCurrentsAdmin.sh")][lpCurrentsAdmin.sh]] ) [[elisp:(org-cycle)][| ]]
 **  #See:  (Window: [[elisp:(blee:bnsm:results-window-show)][?]] | [[elisp:(blee:bnsm:results-window-set 0)][0]] | [[elisp:(blee:bnsm:results-window-set 1)][1]] | [[elisp:(blee:bnsm:results-window-set 2)][2]] | [[elisp:(blee:bnsm:results-window-set 3)][3]] ) || [[elisp:(lsip-local-run-command-here "echo pushd dest")][echo pushd dir]] || [[elisp:(lsip-local-run-command-here "lsf")][lsf]] || [[elisp:(lsip-local-run-command-here "pwd")][pwd]] |
@@ -19,31 +19,83 @@
 **  #See:  [[elisp:(bx:bnsm:top:panel-blee)][Blee]] | [[elisp:(bx:bnsm:top:panel-listOfDocs)][All Docs]]  E|
 ####+END
 ####+BEGIN: blee:bxPanel:title :panelType "=bxPanel=" :title "auto"
-* [[elisp:(show-all)][(>]] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-*   [[img-link:file:/bisos/blee/env/images/fpfByStarElipseTop-50.png][http://www.freeprotocols.org]]_ _   ~Node:: panels/bisos-core -- modelAndTerminology~   [[img-link:file:/bisos/blee/env/images/fpfByStarElipseBottom-50.png][http://www.by-star.net]]
+* [[elisp:(show-all)][(>]] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
+*   [[img-link:file:/bisos/blee/env/images/privateRedHand-50.jpeg][http://www.freeprotocols.org]]_ _   Unknown--~Node:: panels/bisos-core -- modelAndTerminology~   [[img-link:file:/bisos/blee/env/images/privateBlackLock-50.png][http://www.by-star.net]]
 * ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  [[elisp:(org-shifttab)][<)]] E|
 ####+END:
 ####+BEGIN: blee:bxPanel:terseTreeNavigator :panelsList "bxPanel"
 * [[elisp:(show-all)][(>]] [[elisp:(describe-function 'org-dblock-write:blee:bxPanel:terseTreeNavigator)][dbf]]
 * +
-*   =Decedents=  :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/modelAndTerminology/modelAndTerminology")][modelAndTerminology]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/modelAndTerminology/universalBisos")][universalBisos]] *|*
-*                                        *━━━━━━━━━━━━━━━━━━━━━━━━*
-*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/BashIcmFwrk/_nodeBase_")][ =BashIcmFwrk= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/PALS/_nodeBase_")][ =PALS= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/PyCsFwrk/_nodeBase_")][ =PyCsFwrk= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/adoptedComponents/_nodeBase_")][ =adoptedComponents= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/baseDirs/_nodeBase_")][ =baseDirs= ]] *|*
-*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/bisosAccts/_nodeBase_")][ =bisosAccts= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/bootstrap/_nodeBase_")][ =bootstrap= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/bxeAndBxo/_nodeBase_")][ =bxeAndBxo= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/disks/_nodeBase_")][ =disks= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/groupedComponents/_nodeBase_")][ =groupedComponents= ]] *|*
-*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/maintainInterim/_nodeBase_")][ =maintainInterim= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/modelAndTerminology/_nodeBase_")][ =modelAndTerminology= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/platform/_nodeBase_")][ =platform= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/projs/_nodeBase_")][ =projs= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/registrations/_nodeBase_")][ =registrations= ]] *|*
-*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/sites/_nodeBase_")][ =sites= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/sync/_nodeBase_")][ =sync= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/virtualization/_nodeBase_")][ =virtualization= ]] *|*
-*   /Ancestors/  :: [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/_nodeBase_")][ =bisos-core= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/_nodeBase_")][ = /<panels>/ = ]] *|* [[elisp:(dired "//bisos")][ ~bisos~ ]] *|*
+*   =Decedents=  :: [[elisp:(dired "//bisos/panels/bisos-core/modelAndTerminology/.aiActivity.cs")][ ~.aiActivity.cs~ ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/modelAndTerminology/bisosDirStructure")][bisosDirStructure]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/modelAndTerminology/modelAndTerminology")][modelAndTerminology]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/modelAndTerminology/universalBisos")][universalBisos]] *|* 
+*                                        *━━━━━━━━━━━━━━━━━━━━━━━━*                            
+*   *Siblings*   :: [[elisp:(dired "//bisos/panels/bisos-core/.aiActivity.cs")][ ~.aiActivity.cs~ ]] *|* [[elisp:(dired "//bisos/panels/bisos-core/.claude")][ ~.claude~ ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/AI/_nodeBase_")][ =AI= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/BashIcmFwrk/_nodeBase_")][ =BashIcmFwrk= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/PALS/_nodeBase_")][ =PALS= ]] *|* 
+*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/PyCsFwrk/_nodeBase_")][ =PyCsFwrk= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/adoptedComponents/_nodeBase_")][ =adoptedComponents= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/aiActivity-outputs/_nodeBase_")][ = /<aiActivity-outputs>/ = ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/asc/_nodeBase_")][ = /<asc>/ = ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/baseDirs/_nodeBase_")][ =baseDirs= ]] *|* 
+*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/bisos-dev/_nodeBase_")][ = /<bisos-dev>/ = ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/bisos-evolution/_nodeBase_")][ = /<bisos-evolution>/ = ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/bisos-pip/_nodeBase_")][ =bisos-pip= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/bisosAccts/_nodeBase_")][ =bisosAccts= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/bootstrap/_nodeBase_")][ =bootstrap= ]] *|* 
+*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/bxeAndBxo/_nodeBase_")][ =bxeAndBxo= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/capability/_nodeBase_")][ =capability= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/disks/_nodeBase_")][ =disks= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/gitlabBpo/_nodeBase_")][ =gitlabBpo= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/groupedComponents/_nodeBase_")][ =groupedComponents= ]] *|* 
+*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/maintainInterim/_nodeBase_")][ =maintainInterim= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/modelAndTerminology/_nodeBase_")][ =modelAndTerminology= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/platform/_nodeBase_")][ =platform= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/projs/_nodeBase_")][ =projs= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/rawBisos/_nodeBase_")][ = /<rawBisos>/ = ]] *|* 
+*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/registrations/_nodeBase_")][ =registrations= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/sbom/_nodeBase_")][ =sbom= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/sites/_nodeBase_")][ =sites= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/sync/_nodeBase_")][ =sync= ]] *|* [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/sysChar/_nodeBase_")][ =sysChar= ]] *|* 
+*   *Siblings*   :: [[elisp:(blee:bnsm:panel-goto "//bisos/panels/bisos-core/virtualization/_nodeBase_")][ =virtualization= ]] *|* 
+*   /Ancestors/  :: [[elisp:(blee:bnsm:panel-goto "/bisos/panels/bisos-core/_nodeBase_")][ =bisos-core= ]] *|* [[elisp:(blee:bnsm:panel-goto "/bisos/panels/_nodeBase_")][ = /<panels>/ = ]] *|* [[elisp:(dired "/bisos")][ ~bisos~ ]] *|* [[elisp:(dired "//")][ ~~ ]] *|* 
 *                                   _━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━_                          [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Overview" :anchor "Panel"
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Overview:* |]] <<Panel>>   [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** Model and Terminology of ByStar Digital Ecosystem (DE) and  ByStar Internet Service Operating System (BISOS)
 ** B|
+####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Glossary" :anchor "Glossary" :extraInfo "Every term defined in this panel"
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
+* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Glossary:* |]] <<Glossary>> Every term defined in this panel  [[elisp:(org-shifttab)][<)]] E|
+####+END
+** +
+** Each term links to its definition below. Old names: see each entry's /Formerly/ line.
+| Term                   | In one line                                                                  |
+|------------------------+------------------------------------------------------------------------------|
+| [[BISOS-Compatible-OS]]    | An OS onto which BISOS can be loaded (all are Debian)                        |
+| [[BISOS-Compatible-Box]]   | A Box (always physical) plus a BISOS-Compatible-OS                           |
+| [[BISOS-System]]           | This particular platform, the one we run on (=sys/=)                           |
+| [[Fresh-Debian]]           | A Box with a fresh Debian: the first build stage                             |
+| [[Platform-Evolution]]     | The stages, Fresh-Debian to Sited-Platform, generic and sited paths          |
+| [[Platform]]               | A BISOS-Compatible-OS loaded with BISOS, from Raw-Platform on                |
+| [[sysChar-BXO]]            | The BXO that defines a platform's character (its CBM tree)                   |
+| [[Raw-Platform]]           | A generic, reproducible platform from =raw-bisos.sh=                           |
+| [[RawCbm-Platform]]        | A Raw-Platform with =bro_rawBisos='s CBMs materialized (generic path)          |
+| [[Reg-Platform]]           | A Raw-Platform whose Platform-BPO is identified in the site's CMDB           |
+| [[Sited-Platform]]         | A Reg-Platform with its Platform-BPO's CBMs materialized (was BPO-Container) |
+| [[Platform-BPO]]           | = sysChar-BPO: the BPO that fully defines one sited platform                 |
+| [[platformReconstruction]] | Platforms are disposable: generic, or regenerated from their Platform-BPO    |
+| [[bxo]]                    | BXO types: BPO, BRO, BFO; BSO is any of them used read-only                  |
+| [[ByStar-Realms]]          | Customization domains: collective ... site, projs, platform, user            |
+| [[Capability]]             | A complete piece of functionality, materialized in one shot                  |
+| [[Capability-Taxonomy]]    | Kinds of capability and the CBM capability type that delivers each           |
+| [[Self-Contained-Sysd]]    | scs: independent systemd entries plus their own content                      |
+| [[CBA]]                    | Capability Bundle Abstraction: the framework, =bisos.capability=               |
+| [[CBS]]                    | Capability Bundle Specification: =<name>-cbs.pcs=, in the capability's package |
+| [[CBM]]                    | Capability Bundle Materialization: a leaf pointing to a CBS, with its gate   |
+| [[CBM-Tree]]               | =sys/cbm/<realm>/<capabilityType>/<name>/= in a sysChar-BXO                    |
+| [[Capability-Layers]]      | Generic package, then CapabilityBPO and niching                              |
+| [[CapabilityQualifier]]    | PlatformModel, Abode, PlatformPurpose, Realm: checked by the CBS             |
+| [[CapabilityDisqualified]] | What a CBS reports, and stops, on a qualifier mismatch                       |
+| [[Platform-Character]]     | Models, Abodes, Purposes, Distros: the initials of a Platform-BPO id         |
+| [[Platform-Construction]]  | Always through a Platform-BXO: Generic-Public, Generic-Sited, Specific-Sited |
+| [[PlatformModel]]          | What encloses the platform: pure, Host, Guest, container                     |
+| [[Abode]]                  | Where on the network a sited platform is (rims and rings)                    |
+| [[Abode-Edge]]             | Edge: between the public digital world and the physical world                |
+| [[Rims]]                   | Exposed, Inner and Outer (roaming) Rim: abodes inside the edge               |
+| [[Rings]]                  | Public Rings: the abodes outside the edge, on the public Internet            |
+| [[PlatformPurpose]]        | What a platform is for (enum Purposes); stored as the file-param =function=    |
+| [[Realm]]                  | The customization domain a capability is specified for                       |
+| [[pbs]]                    | Portable ByStar Service, instantiated as PBSIs                               |
+| [[pbsi]]                   | A PBSI's repos, BPO and account                                              |
+| [[paai]]                   | Possession Assertable Autonomous Identity                                    |
+| [[pals]]                   | Possession Assertable Libre-Halaal Service                                   |
+| [[PyCS-Framework]]         | Commands, services, seeds and planting                                       |
+| [[Dir-Structure]]          | Where things live: =/bisos=, =/bxo=, =~/bpos=, =/de= (bisosDirStructure)             |
+** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "ByStar DE As An Applied Math Theory" :anchor "" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *ByStar DE As An Applied Math Theory:* |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
@@ -55,7 +107,7 @@
 ** As necessary ByStar's use of these technologies is expressed in ByStar's context and with ByStar terminology.
 ** B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "The Universal BISOS" :anchor "" :extraInfo "A Convivial Layer Over Unix"
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *The Universal BISOS:* |]]  A Convivial Layer Over Unix  [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
@@ -65,59 +117,64 @@
 ** Hence digital individual autonomy is ByStar DE's prime directive.
 ** Towards maximizing convivilaity, BISOS inherits from UNIX, Emacs and Python.
 ** -B|
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "Blee: A Unified Usage Environment" :anchor "" :extraInfo "/bisos/blee"
-** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /Blee: A Unified Usage Environment:/ |]]  /bisos/blee  [[elisp:(org-shifttab)][<)]] E|
-####+END
-*** 
-*** Development Environment, Operations Management, Software-Service Integration, User Environment
-*** COMEEGA, Emacs-IDEs, Org-Mode
-*** 
-*** B|
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "Framework For Service Components Integration" :anchor "" :extraInfo "/bisos/core"
-** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /Framework For Service Components Integration:/ |]]  /bisos/core  [[elisp:(org-shifttab)][<)]] E|
-####+END
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "BISOS Programming Languages And Paradigms" :anchor "" :extraInfo "Bash ICM, Py ICM and COMEEGA"
-** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /BISOS Programming Languages And Paradigms:/ |]]  Bash ICM, Py ICM and COMEEGA  [[elisp:(org-shifttab)][<)]] E|
-####+END
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "Adopted Components" :anchor "" :extraInfo "/bisos/core"
-** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /Adopted Components:/ |]]  /bisos/core  [[elisp:(org-shifttab)][<)]] E|
-####+END
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "BxE and BxO Paradigm" :anchor "" :extraInfo "/bxo/iso"
-** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /BxE and BxO Paradigm:/ |]]  /bxo/iso  [[elisp:(org-shifttab)][<)]] E|
-####+END
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "Textual Content Creation And Self-Publication Facilities" :anchor "" :extraInfo "/lcnt"
-** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /Textual Content Creation And Self-Publication Facilities:/ |]]  /lcnt  [[elisp:(org-shifttab)][<)]] E|
-####+END
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "Multi-Media Content Creation And Self-Publication Facilities" :anchor "" :extraInfo "/lcnt"
-** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /Multi-Media Content Creation And Self-Publication Facilities:/ |]]  /lcnt  [[elisp:(org-shifttab)][<)]] E|
-####+END
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "Autonomous Services Extentions" :anchor "" :extraInfo "/bisos/ase"
-** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /Autonomous Services Extentions:/ |]]  /bisos/ase  [[elisp:(org-shifttab)][<)]] E|
+####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "Where Things Live" :anchor "Dir-Structure" :extraInfo "/bisos /bxo ~/bpos /de"
+** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
+** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /Where Things Live:/ |]] <<Dir-Structure>> /bisos /bxo ~/bpos /de  [[elisp:(org-shifttab)][<)]] E|
 ####+END
 *** +
-*** ByName Autonomous Deligated 
-*** B| 
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 2 :sep t :title "BISOS Capabilities Extentions" :anchor "" :extraInfo "/bisos/ce"
-** /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-** [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| /BISOS Capabilities Extentions:/ |]]  /bisos/ce  [[elisp:(org-shifttab)][<)]] E|
-####+END
+*** On a platform, BISOS keeps things under four roots:
+    =/bisos= (BISOS itself), =/bxo= (the BXOs' bases), =~/bpos= (a usage account's BPOs) and =/de=
+    (=/de/sys= this system's data, =/de/run= its runtime, =/de/<ecosystem>= other digital ecosystems).
+    Raw-BISOS also makes accounts: =bisos= (owns BISOS files), =bystar= (the default login; home
+    =/bxo/usg/bystar= on a Box) and =bxisoDelimiter=; BPOs are accounts too, with homes under =/bxo/iso=
+    ([[file:/bisos/git/bxRepos/blee-binders/bisos-core/modelAndTerminology/bisosDirStructure/fullUsagePanel-en.org::Dir-Accounts][Accounts]]).
+    Each directory, what it realizes and what creates it: the
+    [[file:/bisos/git/bxRepos/blee-binders/bisos-core/modelAndTerminology/bisosDirStructure/fullUsagePanel-en.org::Dir-Roots][bisosDirStructure]] sub-panel.
+| Area                           | Where it lives                                   | See              |
+|--------------------------------+--------------------------------------------------+------------------|
+| Blee, the usage environment    | =/bisos/blee=, =/bisos/panels=                       |                  |
+| Bash ICMs, PyCS                | =/bisos/core= (=bsip=, =bpip=), =/bisos/venv/py3=        | [[PyCS-Framework]]   |
+| Adopted service components     | =/bisos/asc=                                       |                  |
+| BxE and BxO                    | =/bxo/iso=, =~/bpos=                                 | [[bxo]]              |
+| Content (LCNT), text and media | =/de/sys/lcnt=, =/de/run/sys/lcnt=, =/bisos/core/lcnt= |                  |
+| Capabilities                   | =/bisos/platform/sys/cbm=, =/bisos/var/cbm=          | [[BISOS-Capability]] |
+| Autonomous services            | =/bisos/pals=, =/bisos/var/palsHere=                 | [[pals]], [[pbs]]        |
+| Other digital ecosystems       | =/de/<ecosystem>=                                  |                  |
+    - Blee covers development, operations, integration and the user environment (COMEEGA, Emacs IDEs,
+      org-mode).
+    - Formerly headings here: "Capabilities Extensions" (=/bisos/ce=) and "Autonomous Services
+      Extensions" (=/bisos/ase=); neither directory was created.
+    - On this platform :: [[bashRun:ls -l /bisos /bxo /de ~/bpos][$the-roots]]
+*** B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "PyCS Framework --- A Comprehensive Substrate" :anchor "PyCS-Framework" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *PyCS Framework --- A Comprehensive Substrate:* |]] <<PyCS-Framework>>   [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** Commands, Services, Seeds and Planting, csPlayer, Modules and Targets
+** =bisos.b= is the PyCS-Foundation: commands (=cs.Cmnd=), their params and args, services, seeds
+   and planting. With the other packages and tools built on it, it forms the PyCS-Framework.
+   - Realized in :: [[file:/bisos/git/bxRepos/bisos-pip/b/py3/panels/bisos.b/_nodeBase_/fullUsagePanel-en.org][bisos.b]] (its panel) and [[file:/bisos/git/bxRepos/bisos-pip/b/README.org][README]]; its sub-panels:
+     - [[file:/bisos/git/bxRepos/bisos-pip/b/py3/panels/bisos.b/bisos.b.cs/_nodeBase_/fullUsagePanel-en.org][bisos.b.cs]] :: CSMU types, params and inputs, services (remote operation),
+       seeds: niching, planting and spread plants
+     - [[file:/bisos/git/bxRepos/bisos-pip/b/py3/panels/bisos.b/bisos.b.b_io/_nodeBase_/fullUsagePanel-en.org][bisos.b.b_io]] :: output and user input (baxo)
+     - [[file:/bisos/git/bxRepos/bisos-pip/b/py3/panels/bisos.b/fileCmndParams/_nodeBase_/fullUsagePanel-en.org][fileCmndParams]] :: file variables, file params, file tree objects (FTO)
+     - [[file:/bisos/git/bxRepos/bisos-pip/b/py3/panels/bisos.b/evolution/_nodeBase_/fullUsagePanel-en.org][evolution]] :: open work on commands, params, examples
+   - See :: [[file:/bisos/git/bxRepos/blee-binders/bisos-core/PyCsFwrk/_nodeBase_/fullUsagePanel-en.org][PyCsFwrk]] (Python frameworks and development) and its sub-panels:
+     - [[file:/bisos/git/bxRepos/blee-binders/bisos-core/PyCsFwrk/pycsFwrkLayerings/_nodeBase_/fullUsagePanel-en.org][pycsFwrkLayerings]] :: =.b=, Foundation, Framework, Substrate;
+       the layering of BISOS packages and their deployment order
+     - [[file:/bisos/git/bxRepos/blee-binders/bisos-core/PyCsFwrk/pycsPkgTypes/_nodeBase_/fullUsagePanel-en.org][pycsPkgTypes]], [[file:/bisos/git/bxRepos/blee-binders/bisos-core/PyCsFwrk/pythonDev/_nodeBase_/fullUsagePanel-en.org][pythonDev]] :: PyCS file types and naming, modules
+     - [[file:/bisos/git/bxRepos/blee-binders/bisos-core/PyCsFwrk/bisos-pip-packaging/_nodeBase_/fullUsagePanel-en.org][bisos-pip-packaging]], [[file:/bisos/git/bxRepos/blee-binders/bisos-core/PyCsFwrk/pypiProc/_nodeBase_/fullUsagePanel-en.org][pypiProc]] :: bisos-pip packages, editable installs
+     - [[file:/bisos/git/bxRepos/blee-binders/bisos-core/PyCsFwrk/csPlayers/_nodeBase_/fullUsagePanel-en.org][csPlayers]], [[file:/bisos/git/bxRepos/bisos-pip/csPlayer/py3/panels/bisos.csPlayer/_nodeBase_/fullUsagePanel-en.org][bisos.csPlayer]] :: the Blee and web CS players
+     - [[file:/bisos/git/bxRepos/blee-binders/bisos-core/PyCsFwrk/pyAdoptedPkgs/rpyc/_nodeBase_/fullUsagePanel-en.org][rpyc]] :: RPyC, used by PyCS services
+     - [[file:/bisos/git/bxRepos/blee-binders/bisos-core/BashIcmFwrk/_nodeBase_/fullUsagePanel-en.org][BashIcmFwrk]] :: Bash ICMs (=/bisos/core/bsip=)
+   - On this platform :: [[bashRun:pip show bisos.b][$bisos.b]] |
+     [[bashRun:compgen -c | grep -e '\.cs$' | sort -u][$cs-on-PATH]] |
+     [[bashRun:compgen -c | grep -e '-seed\.cs$' | sort -u][$seeds-on-PATH]] |
+     [[bashRun:pipPkgsStatus.cs -i pkgsStatus][$bisos-pkgs-status]]
 ** B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "ByStar Realms" :anchor "ByStar-Realms" :extraInfo "~::For Customization and for Scoping::~"
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *ByStar Realms:* |]] <<ByStar-Realms>> ~::For Customization and for Scoping::~  [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
@@ -141,25 +198,137 @@ gathering.
 *** -
 ** BPO Realm Base  --- ~bpo/realm/panel/~
 ** Default BISOS Realms -- /bisos/git/bxRepos/bisos/gatherer
+   - Realized in :: the gatherer tree (=/bisos/git/bxRepos/bisos/gatherer=: =collective=, =nation=, =district=, =site=,
+     =projs=, =user=); in the CBM tree, the first level of =sys/cbm/= (=collective=, =site=, =platform=, =user=, =pals=)
+   - On this platform :: [[bashRun:ls /bisos/git/bxRepos/bisos/gatherer][$gatherer-realms]] | [[bashRun:ls /bisos/platform/sys/cbm][$cbm-realms]]
 ** B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "BXO Types: BPOs, BROs, BFO, BSO" :anchor "bxo" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *BXO Types: BPO, BRO, BFO, BSO:* |]] <<bxo>>   [[elisp:(org-shifttab)][<)]] E|
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
+* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *BXO Types: BPOs, BROs, BFO, BSO:* |]] <<bxo>>   [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** A BXO (ByStar Object) can be one of:
 ** BPO (ByStar Portable Object) -- A gitlab account with multiple repos, that can be managed collectively
 ** BRO (ByStar Repo Object) -- A base directory that is inside a repo -- is read-write
-** BFO (ByStar File Object) -- A base directory, that is local to the platform and is read-write
-** BSO (ByStar Static Object) -- A base directory that is read-only. Same as read-only BFO, BRO or BPO
+** BFO (ByStar File Object) -- A base directory, that is local to the platform and is read-write (it has no repo)
+** BSO (ByStar Static Object) -- A BPO, BRO or BFO used read-only, purely as a data source. Static is a way of use, not a fourth kind of storage
+   - Realized in :: [[file:/bisos/git/bxRepos/bisos-pip/bpo/py3/panels/bisos.bpo/_nodeBase_/fullUsagePanel-en.org][bisos.bpo]] (BPOs and their repos), =bro_*= repos under =bxObjects= (BROs)
+   - See :: [[file:/bisos/git/bxRepos/blee-binders/bisos-core/bxeAndBxo/_nodeBase_/fullUsagePanel-en.org][bxeAndBxo panel]] (BxE registration, realization, activation)
+   - On this platform :: [[bashRun:ls /bxo /bxo/iso][$bxo-accounts]] | [[bashRun:ls -l ~/bpos][$bpos]] |
+                         [[bashRun:platformBasesUpdate.cs -i platformBase obtain | xargs realpath][$platform-BXO]]
+** B|
+####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Platform Evolution: From Fresh-Debian to Sited-Platform" :anchor "Platform-Evolution" :extraInfo "an overview, with pointers to the details"
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
+* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Platform Evolution: From Fresh-Debian to Sited-Platform:* |]] <<Platform-Evolution>> an overview, with pointers to the details  [[elisp:(org-shifttab)][<)]] E|
+####+END
+** +
+** A platform evolves in stages. It is one path up to [[Raw-Platform]]; then it forks:
+   - Generic (no site) :: [[Fresh-Debian]] -> [[Raw-Platform]] -> [[RawCbm-Platform]]. For generic work where
+     no site has been constructed, and for CI/CD regression of the CBMs.
+   - Sited :: [[Fresh-Debian]] -> [[Raw-Platform]] -> [[Reg-Platform]] -> [[Sited-Platform]]. A specific
+     platform, defined and regenerated by its [[Platform-BPO]]. It needs a site first (below).
+| Stage           | Reached by                                                             |
+|-----------------+------------------------------------------------------------------------|
+| [[Fresh-Debian]]    | Installing Debian (one of the two latest releases), nothing else       |
+| [[Raw-Platform]]    | Adding Raw-BISOS and Raw-Blee: no site or user customization           |
+| [[RawCbm-Platform]] | Materializing the enabled CBM leaves of =bro_rawBisos=                   |
+| [[Reg-Platform]]    | Identifying its Platform-BPO in the site's CMDB: probed, or registered |
+| [[Sited-Platform]]  | Materializing its Platform-BPO, including that BPO's CBM leaves        |
+** The same stages by kind of platform, and what does each:
+| Stage           | Box (bare metal)          | KVM guest                   | Container               |
+|-----------------+---------------------------+-----------------------------+-------------------------|
+| Fresh-Debian    | the Debian installer      | a Debian base box           | a =bro_dockerfiles= image |
+| Raw-Platform    | =raw-bisos.sh=, =rawBuildBox.cs= | =rawBuildGuest.cs=   | =rawBuildContainer.cs=  |
+| RawCbm-Platform | =sysCbmManage.cs=         | =sysCbmManage.cs=           | =sysCbmManage.cs=       |
+| Reg-Platform    | probed; mapped or registered | its sysChar-BpoId, given | (not used: rawBisos only) |
+| Sited-Platform  | =sysCharBoxMaterialize.sh= | =sysCharGuestMaterialize.sh= | (not used)          |
+   - =raw-bisos.sh -i installUnsitedBisos= is the bootstrap; the =rawBuild*.cs= commands drive it on many
+     targets (=bisos/raw/rebuild=). =sysCbmManage.cs -i fullyMaterialize= materializes the CBM leaves.
+   - =sysCharBoxDeploy.sh= deploys a Box on a site: it assigns it (its number, its Platform-BPO), realizes
+     and activates it. =siteBoxAssign.sh=, =siteContainerAssign.sh= and =sysCharRealize.sh= do the assigning
+     and realizing separately. A guest's sysChar-BpoId is given when it is materialized.
+   - Docker containers are used only for rawBisos materialization: they stop at RawCbm-Platform.
+** The sited path needs a site first (formerly "BISOS Platform Layerings"):
+   - A) Bootstrapping a [[Raw-Platform]] (formerly "BSO-Platform")
+   - B) BISOS basic site construction (RimsCreation): a Gitlab BPO server, the Rims registrars (unique
+     names and numbers: the CMDB), a site manager console
+   - C) Pure and Host [[Sited-Platform]] factory (formerly "BPO-Platform Factory")
+   - D) Virtualization foundation: VM hosting (kvm, virsh, vagrant, base boxes)
+   - E) Virtualized (KVM guest) Sited-Platform factory
+   Then: PALS self-hosting in the Exposed Rim, and the Sited-Blee-Environment.
+   - See ::
+     [[file:/bisos/git/bxRepos/bxGenesis/start/README.org][bxGenesis/start README]] (Fresh-Debian, =raw-bisos.sh=, VM hosting, the Rims site, PALS, Sited-Blee) |
+     [[file:/bisos/git/bxRepos/bisos/raw/rebuild/README.org][bisos/raw/rebuild README]] (boxes, guests, containers) |
+     [[file:/bisos/git/bxRepos/bxGenesis/start/rawBisosCBMs/README.org][rawBisosCBMs README]] (the CBM layering, regression) |
+     [[file:/bisos/git/bxRepos/bxObjects/bro_rawBisos/bro_rawBisosPlatform/README.org][bro_rawBisosPlatform README]] (the generic CBM tree)
+   - Panels ::
+     [[file:/bisos/git/bxRepos/blee-binders/bisos-core/rawBisos/_nodeBase_/fullUsagePanel-en.org][rawBisos]] | [[file:/bisos/git/bxRepos/blee-binders/bisos-core/bootstrap/hardwareBox/_nodeBase_/fullUsagePanel-en.org][hardwareBox]] | [[file:/bisos/git/bxRepos/blee-binders/bisos-core/sysChar/provisionSelections/kvmHosting/fullUsagePanel-en.org][kvmHosting]] | [[file:/bisos/git/bxRepos/blee-binders/bisos-core/bootstrap/siteGenesis/_nodeBase_/fullUsagePanel-en.org][siteGenesis]] | [[file:/bisos/git/bxRepos/blee-binders/bisos-core/bootstrap/registrations/_nodeBase_/fullUsagePanel-en.org][registrations]] |
+     [[file:/bisos/git/bxRepos/bisos-pip/siteRegistrars/py3/panels/bisos.siteRegistrars/_nodeBase_/fullUsagePanel-en.org][bisos.siteRegistrars]] | [[file:/bisos/git/bxRepos/blee-binders/bisos-core/sysChar/_nodeBase_/fullUsagePanel-en.org][sysChar]] | [[file:/bisos/git/bxRepos/blee-binders/bisos-core/sysChar/sysChar-Provision/_nodeBase_/fullUsagePanel-en.org][sysChar-Provision]]
+   - On this platform ::
+     [[bashRun:platformBasesUpdate.cs -i platformBase obtain | xargs realpath][$which-sysChar-BXO]] |
+     [[bashRun:systemd-detect-virt][$virt]] |
+     [[bashRun:grep -H . /bisos/platform/sys/cbm/collective/*/*/cbmProc.control][$cbm-gates]]
+** /<<Platform-Construction>>::/ Platform Construction is always through a Platform-BXO, the one that
+   =/bisos/platform= points at. Three kinds:
+   - Generic-Public :: a BSO: =bro_rawBisos/bro_rawBisosPlatform=, cid =GAG-raw_=. Read-only with unkept
+     writes: on an auth clone it can be written, with the understanding that it is not kept.
+   - Generic-Sited :: a shared BPO, used as a BSO: =~pmp_VAG-deb13_=, =~pmp_VSG-deb13_= (purpose Generic).
+   - Specific-Sited :: a BPO of its own, customizable: =~pmp_PSS-1002=.
+** The platform of construction, and the kinds it can have:
+   | Platform of construction                   | Kinds                                         |
+   |--------------------------------------------+-----------------------------------------------|
+   | Box                                        | Generic-Public, Generic-Sited, Specific-Sited |
+   | KVM guest, with Vagrant                    | Generic-Sited, Specific-Sited                 |
+   | KVM guest, by hand (not with Vagrant yet)  | Generic-Public                                |
+   | Container =confined=: docker/podman, no sysd | Generic-Public                                |
+   | Container =privileged=: docker, systemd      | Generic-Public                                |
+   | Container =rootless-sysd=: rootless podman   | Generic-Public                                |
+   Containers come from [[file:/bisos/git/bxRepos/bxObjects/bro_dockerfiles/README.org][bro_dockerfiles]], which names its profiles by property, not by tool;
+   its leaves are the test matrix of RawBisos-Reconstruction. =~bystar/raw-bisos= (baked into the
+   =confined= image, inherited with =FROM=) carries Raw-BISOS in. Facts go in through dockerProc's channel,
+   =~bystar/fromDockerProc/= (=containerProc_exec_conveyFromDockerProc=, run first by
+   =containerProc_exec_installRawBisos=): =raw-bisos.fps= has =profile=, =engine=, =release=, =image=, =leaf=.
+** Every Platform-BXO has the same layout (file-params: =<dir>/<name>/value=):
+   : <cid>/self/container.fps/{containerId,boxId,containerNu,model,abode,function}
+   : <cid>/self/box.fps/{uniqueBoxId,boxId,boxNu}    <cid>/steady/net/networkMode.fp
+   : sysChar/sysInfo.fps/{distro,distroType}         sysChar/virtSpec.fps/virtType
+   : var -> /bisos/var/bpoId/<bxoId>                 var/sysCharConveyInfo: this host's facts
+   - A pmp_ BPO's are written by =containerRepoSelf.sh= (from the site registrar) and =sysChar_lib.sh=.
+     On a guest, =sysCharBoxDeploy.sh -i conveyInfoStore= conveys =vmNameQualifier=, =hostCntnr=, the nets.
+   - =GAG-raw_='s are committed in bro_rawBisosPlatform: model =Generic= (G) leaves the enclosure open, and
+     the box, the distro and the virtType are =detected=. =platformBxo.cs -i conveyUpdate= (run by the raw
+     build, =bsipProvision.sh=) conveys =enclosure=, =virtType=, =distro= and, in a container, =profile=
+     with its =image= and =leaf=: from =~bystar/fromDockerProc/raw-bisos.fps= when dockerProc wrote it, else
+     guessed (=profileSource=; =charReport= WARNs, and checks the profile against PID 1 and the engine).
+   - Read by :: =bisos.platform= =platformBxo= (=charRead=, =charReport=), through =/bisos/platform= for all
+     three kinds; a =detected= value is replaced by the conveyed one. Generic-Public writes no
+     =/bisos/var/bpoId/sysChar.fp=: the bash readers that resolve =~$bpoId= (=this.sh=, =bpoIdPrep=) stay
+     sited-only. The direction is Python (=platformBxo=), out of bash.
+   - On this platform :: [[bashRun:platformBxo.cs -i charReport][$charReport]] | [[bashRun:platformBxo.cs -i charRead][$charRead]] |
+     [[bashRun:platformBxo.cs -i conveyUpdate][$conveyUpdate]] | [[bashRun:ls -l /bisos/platform/var/sysCharConveyInfo][$conveyInfo]]
+** How a Generic-Sited platform takes on its shared BPO (bsip4):
+   1) Once per site (genesis, a new release): =sysCharGenericsRealize.sh= creates each generic BPO from
+      =/bisos/admin/sysChar/generics/= and pushes its repos to the site git server.
+   2) On the KVM host: the BPO's =var/vagrantBase= holds the Vagrantfile;
+      =sysCharGuestMaterialize.sh -i containerGenericMaterialize= runs each generic.
+   3) On the guest: =activate_sysContainerBxo= clones the BPO (=bpoManage.sh -i fullConstruct=) and creates
+      =var=; =bisosContainerSelect= writes =sysChar.fp=; =conveyInfoStore= writes the guest's facts;
+      =platformBase update= points =/bisos/platform= at the BPO. Nothing is pushed back.
+** =/bisos/admin/sysChar= (repo bisos/admin): its use and relevance are questioned.
+   - =generics/Virt/{Auto,Shield}/Generic/<distro>/= :: a list of the generic classes (deb10 to deb13,
+     ub2004, bx_*), read only by =site_lib.sh= =vis_containersGenericsAssignList= (a =find=): which generic
+     BPOs =sysCharGenericsRealize.sh= creates, and which the KVM host runs. The same facts are registered
+     again in the site registrar. To move: to =bisos.platform= (beside the enums) or the site registrar.
+   - =siteGenesis/{Host,Guest}/Shield/Server/first/= :: read by nothing; both are copies of =VSG-deb11_=
+     (even "Host" says =model= Virt). Stale: to delete.
 ** B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "System, Platform, BpoHolder" :anchor "Systems Terminology" :extraInfo "BSOs vs BPOs (Static vs Portable)"
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *System, Platform, BpoHolder:* |]] <<Systems Terminology>> BSOs vs BPOs (Static vs Portable)  [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
-** A /Box/, is computer hardware without regard to its OS. A Box can be physical or virtual.
-** /BlankBox/:: A blank computer, capable of becomeing a DebianBox
+** A /Box/, is computer hardware without regard to its OS. A Box is always physical: a virtual machine is not a Box but a /Guest/ (below).
+** /BlankBox/:: A blank computer, capable of becoming a DebianBox
 ** /DebianBox/:: A computer loaded with Debian
 ** /ChromeBox/:: A Google ChromeBook
 ** /ChromeOsDeb::/ Debian VM in ChromeBox
@@ -172,115 +341,313 @@ gathering.
 ** /Dedicated System/:: A printer, a scanner
 ** /Unix System/: A computer loaded with Unix that is other than Debian
 ** /<<Fresh-Debian>>::/ A DebianBox with a fresh Debian installation: the first stage of a platform's build evolution.
-** /<<Raw-Platform>>::/ A stage in the build evolution of a platform: a [[BISOS-Compatible-Box]], derived from a [[Fresh-Debian]], loaded with BISOS Software as box00-bystar. Not registered in a BISOS-Site (not "sited" yet).
-** /<<Reg-Platform>>::/ A [[Raw-Platform]]  registered in a BISOS-Site.
-** /<<Platform>>::/ is either of [[BSO-Platform]] or [[BPO-Container]]
-** /<<BSO-Platform>>::/ is Debian + BISOS Environment (basic accounts, groups, software) + Bootstraping BSO
-** BSO:: (BISOS Static Object) BPO without a git
-** Bootstraping BSO:: Initial BSOs intended to be replaced with BPOs after RimsCreation
-** Orphand BSO:: BSO's emulating BPOs for Facilities and Services
-** Orphan Platform:: Platform + Orphand BSOs
+** /<<Platform>>::/ A [[BISOS-Compatible-OS]] loaded with BISOS, at any stage of its build evolution from [[Raw-Platform]] on:
+   [[Raw-Platform]], [[RawCbm-Platform]], [[Reg-Platform]] or [[Sited-Platform]].
+   Its character (which capabilities it has) is defined by a [[sysChar-BXO]]. Platforms are disposable (see [[platformReconstruction]]):
+   a RawCbm-Platform because it is generic (any copy will do), a Sited-Platform because its [[Platform-BPO]] fully
+   defines it (it can be regenerated exactly).
+   - Realized in :: =bisos.platform= (=platformBases=, =platformCharName= and its enum modules; no panel yet), [[file:/bisos/git/bxRepos/bisos-pip/capability/py3/panels/bisos.capability/_nodeBase_/fullUsagePanel-en.org][bisos.capability]] (its CBM tree)
+   - On this platform :: [[bashRun:platformBasesUpdate.cs -i platformBase obtain | xargs realpath][$which-sysChar-BXO]] | [[bashRun:systemd-detect-virt][$virt]] | [[bashRun:hostnamectl][$hostnamectl]]
+** Build evolution of a platform, two paths from a [[Raw-Platform]]:
+   - Generic (no site):  [[Fresh-Debian]] -> [[Raw-Platform]] -> [[RawCbm-Platform]]
+   - Sited:              [[Fresh-Debian]] -> [[Raw-Platform]] -> [[Reg-Platform]] -> [[Sited-Platform]]
+** /<<sysChar-BXO>>::/ The [[bxo]] that defines a platform's character, through its CBM tree. Two kinds:
+   - Generic: =bro_rawBisos= (=/bisos/platform=), a BRO in a public repo: with no site there can be no BPOs.
+     On most platforms it is an anon clone, used read-only as a BSO (so CBM leaf state is kept under =/bisos/var/cbm/=).
+   - Specific: the platform's [[Platform-BPO]] (sysChar-BPO), in a sited environment.
+   Both CBM trees point to the same CBSs; they differ in which leaves they have and enable.
+   - See :: [[file:/bisos/git/bxRepos/bxObjects/bro_rawBisos/bro_rawBisosPlatform/README.org][bro_rawBisosPlatform/README.org]] (the generic tree),
+     [[Platform-Construction]] (the three kinds, and their common layout)
+   - On this platform :: [[bashRun:platformBasesUpdate.cs -i platformBase obtain | xargs realpath][$which-sysChar-BXO]] | [[bashRun:platformBasesUpdate.cs -i siteBase obtain | xargs realpath][$siteBase]]
+** /<<Raw-Platform>>::/ A stage in the build evolution of a platform: derived from a [[Fresh-Debian]] (on a Box, or as a Guest), loaded with BISOS Software as box00-bystar by =raw-bisos.sh=. A generic, reproducible platform.
+   It holds BSOs and BROs (=bro_rawBisos= as =/bisos/platform=), not BPOs: BPOs come with a site. Formerly also called BSO-Platform.
+   - Realized in :: =raw-bisos.sh= ([[file:/bisos/git/bxRepos/bxGenesis/start/README.org][bxGenesis/start README]]), =bro_rawBisos=
+   - On this platform :: [[bashRun:platformBasesUpdate.cs -i platformBase obtain | xargs realpath][$which-sysChar-BXO]]
+** /<<RawCbm-Platform>>::/ A [[Raw-Platform]] on which the enabled CBM leaves of =bro_rawBisos= (the generic [[sysChar-BXO]]) are materialized, each in its minimal =.internal= form (=sysCbmManage.cs -i fullyMaterialize=).
+   For generic work where no BISOS-Site has been constructed, and to verify that CBMs are functional (CI/CD regression).
+   Docker containers are used only for this (rawBisos materialization). See [[file:/bisos/git/bxRepos/bxGenesis/start/rawBisosCBMs/README.org][rawBisosCBMs/README.org]].
+   - Realized in :: [[file:/bisos/git/bxRepos/bisos-pip/capability/py3/panels/bisos.capability/_nodeBase_/fullUsagePanel-en.org][bisos.capability]] (=sysCbmManage.cs=), [[file:/bisos/git/bxRepos/bisos-pip/pals/py3/panels/bisos.pals/_nodeBase_/fullUsagePanel-en.org][bisos.pals]] (=palsOfSys.cs=)
+   - On this platform :: [[bashRun:grep -H . /bisos/platform/sys/cbm/collective/*/*/cbmProc.control][$cbm-gates]] | [[bashRun:palsOfSys.cs -i palsList][$pals]] | [[bashRun:systemd-detect-virt][$virt]] (=docker=: a rawBisos materialization)
+** /<<Reg-Platform>>::/ A [[Raw-Platform]] in a sited environment whose [[Platform-BPO]] has been identified, in the site's CMDB, not yet a [[Sited-Platform]].
+   The CMDB is a site BPO maintained by the site's registrar.
+   - A Box: its hardware is probed and mapped to the CMDB. If it is there, its Platform-BPO exists (the platform is being
+     regenerated); if not, the Box is registered, which creates a new Platform-BPO.
+   - A KVM Guest: its sysChar-BpoId is specified when it is materialized.
+   - Realized in :: [[file:/bisos/git/bxRepos/bisos-pip/siteRegistrars/py3/panels/bisos.siteRegistrars/_nodeBase_/fullUsagePanel-en.org][bisos.siteRegistrars]] (the registrars; =platformCharThis.cs=), =bisos.platform= (=platformCharName=)
+   - See :: [[file:/bisos/git/bxRepos/blee-binders/bisos-core/bxeAndBxo/_nodeBase_/fullUsagePanel-en.org][bxeAndBxo panel]] (BxE registration)
+   - On this platform :: [[bashRun:cntnrCharThis.cs -i cntnrThis_regBpoId][$regBpoId]] (sited platforms only: it asks the site registrar; to become
+     =platformCharThis.cs -i platformThis_regBpoId= once bisos.siteRegistrars is released, TODO 3.3)
+** /<<Sited-Platform>>::/ A [[Reg-Platform]] on which the CBMs of its [[Platform-BPO]] are materialized: it holds BPOs and is a specific
+   platform, recreated from its Platform-BPO. Replaces the earlier BPO-Container and BPO-Platform.
+   - Formerly :: BPO-Container, BPO-Platform, BCP ("BISOS Container Platform")
+   - Realized in :: [[file:/bisos/git/bxRepos/bisos-pip/siteRegistrars/py3/panels/bisos.siteRegistrars/_nodeBase_/fullUsagePanel-en.org][bisos.siteRegistrars]], =bisos.platform=; bash =sysCharActivate.sh=, =sysCharBoxDeploy.sh= (bsip4)
+   - On this platform :: [[bashRun:cntnrCharThis.cs -i cntnrThis_regBpoId][$regBpoId]] (sited platforms only) | [[bashRun:platformBasesUpdate.cs -i platformBase obtain | xargs realpath][$which-sysChar-BXO]]
+** /BSO/:: See [[bxo]] (BXO Types).
+** Bootstrapping BSO:: Initial BSOs intended to be replaced with BPOs after RimsCreation
+** Orphan BSO:: BSO's emulating BPOs for Facilities and Services
+** Orphan Platform:: Platform + Orphan BSOs
 ** RimsCreation:: Process of Creating: Registrars, RimGitServer, Replacement of BSOs with BPOs
 ** RimsResources:: Registrars, RimGitServer
-** /<<BPO-Container>>/ Same as  [[BPO-Platform]] -- is Platform + BPOs (through BISOS-Site) -- See
-** /<<BPO-Platform>>/ is Platform + BPOs (through BISOS-Site) -- See
-** <<Platform-BPO>> the BPO Associated with the Platform
+** /<<Platform-BPO>>::/ (synonym: /sysChar-BPO/; existing code uses both) The BPO that fully defines one platform's character: its
+   registration and its CBM tree, the specific [[sysChar-BXO]]. It exists from [[Reg-Platform]] on (found in the CMDB, or created by
+   registration) and is materialized to make a [[Sited-Platform]]. sysChar facilities operate on Platform-BPOs in sited environments.
+   In BxE terms it is an Info-Sys-Char (=ic-=) BxIE (see the bxeAndBxo panel).
+   - Realized in :: =bisos.platform= (=PlatformCharName=: its id =pmp_<model><abode><purpose>-<nu>=), [[file:/bisos/git/bxRepos/bisos-pip/siteRegistrars/py3/panels/bisos.siteRegistrars/_nodeBase_/fullUsagePanel-en.org][bisos.siteRegistrars]]
+   - See :: [[file:/bisos/git/bxRepos/blee-binders/bisos-core/bxeAndBxo/_nodeBase_/fullUsagePanel-en.org][bxeAndBxo panel]]
+   - On this platform :: [[bashRun:cntnrCharThis.cs -i cntnrThis_regBpoId][$regBpoId]] (sited platforms only)
 ** ====
-** /Host/:: Qualifier for System in Virtialization host context
-** /Guest/:: Qualifier for System in Virtialization guest context
-** /Non-Virtualized/:: (/Pure/) Qualifier for System when not virtialized.
+** /Host/:: Qualifier for System in Virtualization host context
+** /Guest/:: Qualifier for System in Virtualization guest context
+** /Non-Virtualized/:: (/Pure/) Qualifier for System when not virtualized.
+   - Realized in :: =bisos.platform= =Models= ([[Platform-Character]]); the detected [[PlatformModel]] is TODO 2.2
+   - On this platform :: [[bashRun:systemd-detect-virt][$virt]] | [[bashRun:hostnamectl][$hostnamectl]]
 ** ====
 ** /UsageEnvironmentPlatform/::
 ** /ServiceEnvironmentPlatform/::
 ** ====
 **  what are other names for computer
 ** B|
+####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Platform Character: Models, Abodes, Purposes, Distros" :anchor "Platform-Character" :extraInfo ""
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
+* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Platform Character: Models, Abodes, Purposes, Distros:* |]] <<Platform-Character>>   [[elisp:(org-shifttab)][<)]] E|
+####+END
+** +
+** /Platform-Character::/ The recorded character of a Platform-BXO ([[Platform-Construction]]): enumerations
+   whose initials make up its id, as in a [[Platform-BPO]]'s =pmp_<model><abode><purpose>-<nu>=. E.g.
+   =pmp_HSS-1001= is a Host, in the Shield abode, a Server, number 1001; =GAG-raw_= (bro_rawBisosPlatform)
+   is Generic, Auto, Generic. The site registrars store these ids: an initial, once used, never changes.
+   - Realized in :: =bisos.platform=, one module per enum: [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformModels.py][platformModels.py]] (=Models=),
+     [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformAbodes.py][platformAbodes.py]] (=Abodes=), [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformPurposes.py][platformPurposes.py]] (=Purposes=),
+     [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformDistros.py][platformDistros.py]] (=Distros=); a CBM applicability check imports only the one it
+     needs. [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformCharName.py][platformCharName.py]] (=PlatformCharName=, which composes and parses the id)
+     re-exports them. Moved from =bisos.cntnr= (TODO 3.3).
+   - On this platform :: [[bashRun:cntnrCharName.cs -i withInitialsName_getDict HSS-1001][$getDict-HSS-1001]]
+     (=platformCharName.cs= once released); this platform's own id: see [[Platform-BPO]]
+** /Models/:: How the platform is enclosed, as registered.
+   | Member  | Initial | Meaning                                                             |
+   |---------+---------+---------------------------------------------------------------------|
+   | Host    | H       | A Box that hosts KVM guests (Host, in [[Systems Terminology]])          |
+   | Pure    | P       | A Box, not virtualized (Non-Virtualized)                            |
+   | Virt    | V       | A virtual machine: a Guest                                          |
+   | Generic | G       | Not fixed by the record: =GAG-raw_= ([[Platform-Construction]]); detected |
+   The detected [[PlatformModel]] (TODO 2.2) is new and richer: it adds containers, and what a platform
+   can host.
+   - Module :: [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformModels.py][platformModels.py]] (=Models=); stored as the file-param =model=
+** /Abodes/:: Where on the network the platform is ([[Rims]], [[Rings]]). Old and new members coexist.
+   | Member       | Initial | Status  | Meaning                                             |
+   |--------------+---------+---------+-----------------------------------------------------|
+   | Rim_outer    | Ro      | current | Outer Rim: roaming devices                          |
+   | Mobile       | M       | old     | = Rim_outer                                         |
+   | Auto         | A       | open    | DHCP, randomly assigned; decided: same as Outer Rim |
+   | Rim_inner    | Ri      | current | Inner Rim                                           |
+   | Shield       | S       | old     | = Rim_inner                                         |
+   | Rim_exposed  | Re      | current | Exposed Rim                                         |
+   | Perim        | Perim   | old     | = Rim_exposed                                       |
+   | Svc          | Se      | open    | Service Exposed Ring                                |
+   | Svc_interior | Si      | open    | Service interior: the ring's DMZ                    |
+   | Internet     | I       | old     | The public Internet                                 |
+   - Module :: [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformAbodes.py][platformAbodes.py]] (=Abodes=); stored as the file-param =abode=
+** /Purposes/:: (/<<PlatformPurpose>>/) What a platform is for: a UsageEnvironment or a
+   ServiceEnvironment.
+   | Member    | Initial | Meaning                                             | Was rawBisosType |
+   |-----------+---------+-----------------------------------------------------+------------------|
+   | LinuxU    | L       | A Linux usage environment                           | usageEnv         |
+   | AndroidU  | A       | An Android usage environment (AndroidBox, Termux)   |                  |
+   | ChromeVmU | C       | A Debian VM in a ChromeBox (ChromeOsDeb)            |                  |
+   | Server    | S       | A service environment                               | server           |
+   | Devel     | D       | A development environment                           | devel            |
+   | Generic   | G       | No specific purpose; also the generic Platform-BPOs | common           |
+   - Defined in :: Python only: the enum =Purposes= in [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformPurposes.py][platformPurposes.py]] (re-exported
+     by =platformCharName.py= and =bisos.cntnr=). Bash has no list of the values: it carries the member
+     name as a string and tests only for =Generic= (=sysChar_lib.sh=: the Vagrant base box;
+     =containerRepoSelf.sh=: the network mode).
+   - Stored as :: the file-param =function=, valued with the member name (e.g. =Server=), in the
+     Platform-BPO: =~pmp_<id>/<containerId>/self/container.fps/function=, beside =model=, =abode=, =containerId=,
+     =containerNu= and =boxId=. =containerRepoSelf.sh -i selfUpdateFull= (run by =sysCharRealize.sh=) copies
+     it from the site registrar's container record, =<siteContainersBase>/<model>/<abode>/<purpose>/<nu>/=,
+     where the purpose is also a directory level (=bisos.siteRegistrars= =containerRegfps.py=).
+   - One concept, three names: the enum =Purposes=, the option =--purpose= (=fp_container_purpose=) and the
+     file-param =function=. The stored name stays =function=: existing Platform-BPOs carry it.
+   - Both paths: registered on a [[Sited-Platform]] (the id's third initial, and =function=); on a
+     [[RawCbm-Platform]] it is =Generic=, committed in =GAG-raw_=. It replaces rawBisosType (deleted 2026-12-25).
+   - A generic Platform-BPO has Purpose =Generic= and a distro in place of its number: =pmp_VAG-deb12_=,
+     realized from =<siteContainersBase>/Virt/Auto/Generic/deb12= (=sysCharRealize.sh=).
+** /Distros/:: The OS release: =deb10=, =deb11=, =deb12=, =deb13=, =ub2004=. Not part of the id.
+   - Module :: [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformDistros.py][platformDistros.py]] (=Distros=)
+** Open, to decide with TODO 2.2 (the code is unchanged until then):
+   1) =Abodes= has no Edge member ([[Abode-Edge]]).
+   2) =Auto= (A), =Mobile= (M) and =Rim_outer= (Ro): three members for one abode.
+   3) =Svc= (Se) and =Svc_interior= (Si), against one abstraction, Public Rings; =Internet= (I) is old.
+   4) Done (2026-12-25): =Distros= has =deb13=, the current Debian.
+   5) Two-letter initials (Ro, Ri, Re, Se, Si) are written into ids but cannot be parsed back: the parser
+      (=setPlatformCharName_withInitialsName=) reads one character per initial.
+   6) =Models= has =Virt= (V) but no container. =Generic= (G) was added for =GAG-raw_=; a container's
+      enclosure is conveyed (=enclosure=), not registered.
+   7) Decided (2026-12-25): a [[RawCbm-Platform]]'s PlatformPurpose is =Generic=, in =GAG-raw_=.
+** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Disposable Platform and Platform Reconstruction" :anchor "platformReconstruction" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Disposable Platform and Platform Reconstruction:* |]] <<platformReconstruction>>   [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
-** BISOS Platforms are disposable. You can reconstruct them at will.
+** BISOS Platforms are disposable. You can reconstruct them at will, in two senses (see [[Platform]]):
+   - a [[RawCbm-Platform]] because it is generic: any copy will do (a [[Raw-Platform]] from a [[Fresh-Debian]],
+     then the CBM tree of =bro_rawBisos=);
+   - a [[Sited-Platform]] because its [[Platform-BPO]] fully defines it: it is regenerated exactly.
 ** Or upgrade them to the next debain/python easily.
 ** You can also easily remove a PALS from Platform and add it to a different platform. PALS-Portability.
-** Reconstruction of a platform involves these steps:
-1) Select a Platform-BXO
+** Reconstruction of a platform (here, as a KVM Guest built with Vagrant) involves these steps:
+1) Select its [[Platform-BPO]] (formerly "Platform-BXO"; a KVM Guest's sysChar-BpoId is specified when it is materialized)
 2) Use Vagrant to build (reconstruct) a new image for that platform
-3.1) Debian image selection based on Platform-BXO information (or default to Vagrant selction)
-3.2) Assign Memory, Disk, Network based on Platform-BXO information
-3.3) Assign IP Addresess based on  Platform-BXO information
+3.1) Debian image selection based on Platform-BPO information (or default to Vagrant selction)
+3.2) Assign Memory, Disk, Network based on Platform-BPO information
+3.3) Assign IP Addresess based on  Platform-BPO information
 4.1) Apply /bisos/git/bxRepos/bisos-pip/capability/py3/bin/capMaterializationDispatch.cs
 and /bisos/git/bxRepos/bisos-pip/capability/py3/bin/cbm-materialize-cbs.cs
-to /bisos/platform/sys/cbm/    file.
+to /bisos/platform/sys/cbm/    file (the CBM tree; on the generic path: =sysCbmManage.cs -i fullyMaterialize=).
 4.2) If any PALS are specified, trigger materialization of those as well
 5.1) Activate the specified PALS
 5.2) For each PALS, go to the sys/cbm dir of the PALS and materialize them
 ** Reboot After initial Platform VM Image Reconstruction
 ** Login triggers Gnome initial Customizations
 ** -B|
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "BISOS Capabilities -- Inceptors, Inception and Induction" :anchor "BISOS-Capability" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *BISOS Capabilities -- Inceptors, Inception and Induction:* |]] <<BISOS-Capability>>   [[elisp:(org-shifttab)][<)]] E|
+####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "BISOS Capabilities, CBMs and CapabilityQualifiers" :anchor "BISOS-Capability" :extraInfo ""
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
+* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *BISOS Capabilities, CBMs and CapabilityQualifiers:* |]] <<BISOS-Capability>>   [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
-** Recommended Naming Chain
-- Capability: The feature being added. -- NOTYET, point to Capability Taxonomy
-- Inceptor: The portable object that initiates the process.
-- Inception: The specific event/trigger that kicks off the sequence.
-- Induction: The background process of integrating the capability into the platform.
-** -B|
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "RawBISOS Capabilities and PALS" :anchor "RawBISOS-Capabilities and PALS" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *RawBISOS Capabilities and PALS:* |]] <<RawBISOS-Capabilities and PALS>>   [[elisp:(org-shifttab)][<)]] E|
-####+END
-** +
-** RawBISOS Capabilities and PALS Will Be:
-- /bisos/git/bxRepos/bxObjects/bro_rawBisos/bro_rawBisosPlatform/sys/cbm
-- /bisos/git/bxRepos/bxObjects/bro_rawBisos/bro_rawBisosPlatform/sys/palsList
-- /bisos/git/bxRepos/bxObjects/bro_rawBisos/bro_rawBisosPals
-- /bisos/git/bxRepos/bxObjects/bro_rawBisos/bro_rawBisos_pbsi-00
-** -B|
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "BISOS Platform Layerings" :anchor "" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *BISOS Platform Layerings:* |]]    [[elisp:(org-shifttab)][<)]] E|
-####+END
-** +
-** A)  Bootstrapping  /BSO-Platform/
-** B)  BISOS Basic Site Construction
-** C)  Pure and Host /BPO-Platform/ Factory
-** D)  Virtualization Foundation
-** E)  Virtualized BPO-Platform Factory
+** This section defines capabilities; other documents point here. The mechanism (verbs, seeds) is in the
+   [[file:/bisos/git/bxRepos/bisos-pip/capability/README.org][bisos.capability README]], the generic path and the catalog of CBMs in
+   [[file:/bisos/git/bxRepos/bxGenesis/start/rawBisosCBMs/README.org][rawBisosCBMs/README.org]], authoring in the =cbm-authorship= and =cbm-package-authorship= skills.
+   - Realized in :: =bisos.capability= ([[file:/bisos/git/bxRepos/bisos-pip/capability/py3/panels/bisos.capability/_nodeBase_/fullUsagePanel-en.org][its panel]]; its
+     [[file:/bisos/git/bxRepos/bisos-pip/capability/py3/panels/bisos.capability/materializationLayers/_nodeBase_/fullUsagePanel-en.org][materializationLayers]] sub-panel is historical).
+   - The generic trees, in =bro_rawBisos=: the CBM tree =bro_rawBisosPlatform/sys/cbm/= (=/bisos/platform/sys/cbm/=), this
+     platform's PALS-BXOs =bro_rawBisosPlatform/sys/pals/= (bisos.pals =palsOfSys.cs=), the example PALS-BXO
+     =bro_rawBisosPals/=; a PBSI BXO (=bro_rawBisos_pbsi-00=) is planned.
+** /<<Capability>>::/ A complete piece of functionality added to a [[Platform]], not a software package: its software,
+   its systemd units, its DNS entry, its nginx vhost, its configuration, declared once and materialized in one shot.
+   A capability can contain other capabilities (a web virdom service contains independent services).
+   Which capabilities a platform has is its character, defined by its [[sysChar-BXO]].
+** /<<Capability-Taxonomy>>::/ What a materialized capability is, and the capability type (second level of the
+   [[CBM-Tree]]) that delivers it:
+   | Kind                                         | Example                        | Capability type           |
+   |----------------------------------------------+--------------------------------+---------------------------|
+   | BISOS Enhancement (an /Optional Feature/)      | Emacs from source              | =induct=                    |
+   | Usage Enhancement (an /App/)                   | LCNT, av                       | =induct=                    |
+   | Independent Service (a /Service Component/)    | airflow, grafana               | =hereWeb=, =rpyc=             |
+   | Independent Service with its own content     | DHCP, DNS, NAT, router         | self-contained sysd (scs) |
+   | Web Vir Dom Service (/Complete Web Service/)   | 1.mohsen.banan.byname.net      | =hereWeb= (=.internal=), PALS |
+   | Mail Vir Dom Service (/Complete Mail Service/) | main@1.mohsen.banan.byname.net | =hereMail=, PALS            |
+   =hereWeb= is HTTP through =.internal=, =rpyc= a PyCS performer.
+** /<<Self-Contained-Sysd>>::/ (/scs/, earlier "Self Contained Services") A capability whose services are
+   systemd entries that do not depend on each other, and which carries its own content (a DHCP server's
+   leases and ranges, a DNS server's zones): the content and the capability's specification are packaged
+   together in a BXO (an scs BPO, e.g. =pmz_dhcpStatic-privA=). Earlier realized and materialized by bash
+   (=scsRealize.sh=, =scsMaterDhcpServer.sh=, =scsMaterTinydns.sh=, =scsMaterRouter.sh=, =scsMaterWifiApBridged.sh=).
+** /<<CBA>>::/ Capability Bundle Abstraction: the framework, =bisos.capability= (=cba_seed=, =cba_sysd_seed=, the =cbs_*= verbs).
+** /<<CBS>>::/ Capability Bundle Specification: one capability's declaration, a =<name>-cbs.pcs= in the capability's
+   package (its sboms, units, assembly). It also states which [[CapabilityQualifier]] values it applies to, and checks them.
+   - On this platform :: [[bashRun:compgen -c | grep -e '-cbs\.pcs$' | sort -u][$CBSs-on-PATH]]
+** /<<CBM>>::/ Capability Bundle Materialization: turning a CBS into installed, configured, running state on this
+   platform. A CBM leaf *points to* a CBS (=cbmProc.spcs=: =capabilityName= + =cbsSpec=); it never duplicates it.
+** /<<CBM-Tree>>::/ =sys/cbm/<realm>/<capabilityType>/<capabilityName>/= in a [[sysChar-BXO]] (=bro_rawBisos= as
+   =/bisos/platform=, or the [[Platform-BPO]]); a PALS-BXO declares its own CBMs, planted under =sys/cbm/pals/=.
+   - realm: the [[ByStar-Realms]] customization domain the capability is specified for (=collective=, =site=,
+     =platform=, =user=; and =pals=, which is a tree level, not a ByStar Realm).
+   - capability type: how it is delivered: =hereWeb=, =hereMail=, =rpyc=, =induct= (not a service: its CBS
+     inducts software and configuration into the platform, and nothing runs afterwards).
+   - The gate, =cbmProc.control=: =available= (planted, the initial state; never materialized automatically),
+     =enabled= (materialized with the tree), =disabled= (skipped). The leaf's outcome log is under =/bisos/var/cbm/=.
+   - On this platform :: [[bashRun:grep -H . /bisos/platform/sys/cbm/collective/*/*/cbmProc.control][$cbm-gates]] |
+                         [[bashRun:ls /bisos/var/cbm][$cbm-status-logs]]
+** /<<Capability-Layers>>::/ How a capability reaches real use:
+   1) Generic CBM package (=bisos.<name>=): minimal, out-of-the-box, reachable as =<name>.internal=; materialized
+      on a [[RawCbm-Platform]] from =bro_rawBisos=, and so regression-testable.
+   2) CapabilityBPO and niching (later): one installation's customization (scale, site settings, security),
+      applied over the generic CBS. A [[Self-Contained-Sysd]] capability's own content is carried the same way.
+   Where a CBM runs for real (alongside others, or in a dedicated VM) is independent of whether it comes up on a
+   RawCbm-Platform.
+   - On this platform :: [[bashRun:webSitesEnabled.cs -i sitesList][$internal-sites]] | [[bashRun:webSitesEnabled.cs -i verify][$verify-sites]]
+     (the =hereWeb= capabilities materialized here, and whether each answers)
+** /<<CapabilityQualifier>>::/ A property of the platform that decides whether a capability may be materialized
+   there. The [[CBS]] states which values it applies to and checks them; on a mismatch it reports
+   /<<CapabilityDisqualified>>/ and stops. The [[CBM]] gate says whether a capability is wanted; its qualifiers say
+   whether it can be here.
+   | Qualifier       | Values                         | Known by                      | Applies        |
+   |-----------------+--------------------------------+-------------------------------+----------------|
+   | PlatformModel   | pure, Host (kvm), Guest (kvm), | detected                      | both paths     |
+   |                 | container (docker)             |                               |                |
+   | Abode           | Outer, Inner, Exposed Rim;     | declared in the Platform-BPO  | Sited-Platform |
+   |                 | Public Rings                   |                               |                |
+   | PlatformPurpose | LinuxU, Server, Devel, ...     | registered (Platform-BPO);    | both paths     |
+   |                 |                                | declared on the generic path  |                |
+   | Realm           | the ByStar Realms              | the leaf's place in the tree; | both paths     |
+   |                 |                                | the CBS checks it             |                |
+   - /<<PlatformModel>>/: what encloses the platform (see Host, Guest, Non-Virtualized in [[Systems Terminology]]).
+   - /<<Abode>>/: where on the network the platform is (see ByStar Network Abodes, below); only a
+     [[Sited-Platform]] has one, declared in its [[Platform-BPO]].
+   - [[PlatformPurpose]]: what the platform is for (the enum =Purposes=), on both paths.
+   - /<<Realm>>/: one of the [[ByStar-Realms]], declared by the leaf's place in the [[CBM-Tree]]; a customization
+     domain. A capability specified as =collective= may actually do =site=: the CBS catches that
+     (CapabilityDisqualified). A realm does not forbid anything by itself.
+   - Docker containers are used only on the generic path (rawBisos materialization).
+   - PlatformModel's full set of values is still open (modelAndTerminology Stage 2, 2.2). Its enum is to
+     join =bisos.platform='s Models, Abodes, Purposes ([[Platform-Character]]); =bisos.cntnr= is to be
+     retired.
+   - On this platform :: [[bashRun:systemd-detect-virt][$PlatformModel-hint]] (until a detector exists, TODO 2.2); Abode: none
+     on an unsited platform; PlatformPurpose: not yet declared on a generic platform.
+** Related sections below: PALS Materialization (a special form of capability materialization), PBSI Materialization.
 ** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "BISOS Usage Environment Layerings" :anchor "" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *BISOS Usage Environment Layerings:* |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "BISOS Service Environment Layerings" :anchor "" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *BISOS Service Environment Layerings:* |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "ByStar Network Abodes --- Rings, Edge and Rims --- Portable and Transferable" :anchor "" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *ByStar Network Abodes --- Rings, Edge and Rims --- Portable and Transferable:* |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
-** Portability is movement of information  between BpoContainers and  is through BPOs.
-** Transferability is relocation of services between Rings, Between Rims and between Exposed Rim and Rings.
+** Portability is movement of information between Sited-Platforms (formerly "BpoContainers"),
+   through BPOs.
+** Transferability is relocation of services between Rings, between Rims, and between the Exposed Rim
+   and the Rings.
+** *[Figure placeholder]* Network Abodes: a circular model for network area labeling
+   (document 120033, section 17.7, Figure 17.4). The image is to be added.
+** /<<Abode-Edge>>::/ The demarcation between the public digital world and the physical world (people and
+   their private digital environment). Rims are on the inside of the edge, Rings on the outside.
+** /<<Rims>>::/ The three abodes inside the edge, on your premises:
+   - Exposed Rim (formerly Perim; =Rim_exposed=, =Re=) :: externally visible: wifi hotspots, routers,
+     VPNs. Self-hosted PALS are here. Must be well secured.
+   - Inner Rim (formerly Shield; =Rim_inner=, =Ri=) :: behind a firewall: private desktops, file servers,
+     private Gitlab and registrars, security systems and media centers. Usually stationary.
+   - Outer Rim (formerly Mobile, and Auto; =Rim_outer=, =Ro=; =Auto=, =A=) :: portable, roaming devices:
+     laptops, pads, mobile phones. Through Debian's machinery (DHCP and the like) they use different
+     network environments; at home they are behind your firewall. Auto, Outer Rim and roaming devices
+     are the same.
+** /<<Rings>>::/ Public Rings: the abodes outside the edge, on somebody else's premises. For BISOS's
+   abstractions they are one abode: on the public Internet. The book's four Rings (Collocation, Private
+   Cloud, Public Cloud, Public Internet Application Services) are informational. The code has
+   =Svc_interior= (=Si=, "DMZ for Ring") and =Svc= (=Se=, "Service exposed ring"): to be settled with
+   the initials.
+** Segments of the model: PAAI & PALS span the Exposed Rim and the Rings, so a BISOS Libre Service can be
+   transferred between those abodes; AAS (Abstracted Accessible Services) give BISOS access to
+   proprietary application services (e.g. Gmail through Blee-Gnus and BISOS-MARMEE).
+   - Source :: document 120033, section 17.7 (older: where it differs, this panel decides)
+   - Realized in :: =bisos.platform= =Abodes= (old and new names side by side, with their initials);
+     [[file:/bisos/git/bxRepos/bisos-pip/siteRegistrars/py3/panels/bisos.siteRegistrars/siteRegContainer/_nodeBase_/fullUsagePanel-en.org][siteRegContainer]] (old -> new table), [[file:/bisos/git/bxRepos/bisos-pip/siteRegistrars/py3/panels/bisos.siteRegistrars/siteRegNets/_nodeBase_/fullUsagePanel-en.org][siteRegNets]] (abode -> networks)
+   - On this platform :: none on an unsited platform: a Sited-Platform's abode is the second initial
+     of its Platform-BPO id (=pmp_HSS-1001=: =S=, =Shield=).
 ** B|
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Capability Materialization" :anchor "" :extraInfo "See bisos-pip bisos.capability"
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Capability Materialization:* |]]  See bisos-pip bisos.capability  [[elisp:(org-shifttab)][<)]] E|
-####+END
-** +
-** file:/bisos/panels/bisos-core/bisos-pip/bisos.capability/_nodeBase_/fullUsagePanel-en.org
-** file:/bisos/panels/bisos-core/bisos-pip/bisos.capability/materializationLayers/_nodeBase_/fullUsagePanel-en.org
-** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Portable ByStar Service (PBS) and Instances (PBSIs)" :anchor "pbs" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Portable ByStar Service (PBS) and Instances (PBSIs):* |]] <<pbs>>   [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
@@ -289,48 +656,49 @@ to /bisos/platform/sys/cbm/    file.
 ** Examples of PBSs are:  byname.com , bynumber, bywhere, bytopic
 ** PBSs can be instastatiated as PBSIs.
 ** Examples of PBSIs are:  1.mohsen.banan.byname.net, 1-425-555-1000.bynumber.net
-** pbsis have their own repos in PALS. Typically as ~pals/pbsi-<instanceNumber>.
-** pbsi-<instanceNumber> is then created as a user on the platform.
-** The information related to registration of pbsi-<instanceNumber> is kept as [[PAAI]] in ~pals/pbsi-<instanceNumber>
-** ~pals/pbsi-<instanceNumber>/paai -- Which include the information by which pbsi-<in> was obtained.
+** A PBSI's repos, BPO and account: see [[pbsi]] (next section).
+   - On this platform :: none yet (no PBSI here; =bro_rawBisos_pbsi-00= is planned).
 ** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Portable ByStar Service Instances (PBSIs) BPOs and Accounts" :anchor "pbsi" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
-* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Portable ByStar Service (PBS) and Instances (PBSIs):* |]] <<pbs>>   [[elisp:(org-shifttab)][<)]] E|
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
+* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Portable ByStar Service Instances (PBSIs) BPOs and Accounts:* |]] <<pbsi>>   [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** pbsis have their own BPOs that are reffered to in PALS BPO.
 ** The pbsi BPO is usually in the form of xxx_pbsi-<instanceNumber>
 ** There is a ~xxx_pbsi-<instanceNumber>/home which becomes the home directory of ~pbsi-<instanceNumber> account.
-** Typically as ~pals/pbsi-<instanceNumber>.
+** pbsis have their own repos in PALS, typically as ~pals/pbsi-<instanceNumber>.
 ** pbsi-<instanceNumber> is then created as a user on the platform.
-** The information related to registration of pbsi-<instanceNumber> is kept as [[PAAI]] in ~pals/pbsi-<instanceNumber>
+** The information related to registration of pbsi-<instanceNumber> is kept as [[paai]] in ~pals/pbsi-<instanceNumber>
 ** ~pals/pbsi-<instanceNumber>/paai -- Which include the information by which pbsi-<in> was obtained.
 ** -B|
 
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "PAAI" :anchor "paai" :extraInfo "~Possession Assertion Autonomous Identity~"
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *PAAI:* |]] <<paai>> ~Possession Assertion Autonomous Identity~  [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** Possesion Assertable Autonomous Identity (PAAI) = PAAI-Framework + domainName + registrations + PALSs
 ** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "PALS" :anchor "pals" :extraInfo "~Possession Assertion Libre-Hallal Services~"
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *PALS:* |]] <<pals>> ~Possession Assertion Libre-Hallal Services~  [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** Possesion Assertable Libre-Halaal Service (PALS) = paai-BPO + Service Software + PAAI-Framework ()
+   - Realized in :: [[file:/bisos/git/bxRepos/bisos-pip/pals/py3/panels/bisos.pals/_nodeBase_/fullUsagePanel-en.org][bisos.pals]] (=palsOfSys.cs=: this platform's PALS-BXOs and their CBMs; =palsHereInfo.cs=: their
+     =.internal= names; the PALS-BXO =bro_rawBisosPals= as the example)
+   - On this platform :: [[bashRun:palsOfSys.cs -i palsList][$pals]] | [[bashRun:palsHereInfo.cs -i palsHereList][$pals-here]]
 ** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "PALS Materialization" :anchor "" :extraInfo "Relates to both Capability and PBS Materialization"
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *PALS Materialization:* |]]  Relates to both Capability and PBS Materialization  [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** PALS Materialization is a special form of Capability Materialization
 ** -B|
 ####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Portable ByStar Service Instance (PBSI) Materialization" :anchor "" :extraInfo ""
-* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/
+* /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
 * [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Portable ByStar Service Instance (PBSI) Materialization:* |]]    [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
@@ -350,17 +718,16 @@ to /bisos/platform/sys/cbm/    file.
 *** TODO Some Idea
 ####+BEGIN: blee:bxPanel:evolutionMaintainers
 ** [[elisp:(show-all)][(>]] [[elisp:(describe-function 'org-dblock-write:blee:bxPanel:evolutionMaintainers)][dbf]]
-** [[elisp:(show-all)][|n]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(org-cycle)][| /Bug Reports, Development Team:/ | ]]  <<Maintainers>>
+** [[elisp:(show-all)][|n]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(org-cycle)][| /Bug Reports, Development Team:/ | ]]  <<Maintainers>>  
 ***  Problem Report                       ::   [[elisp:(find-file "")][Send debbug Email]]
 ***  Maintainers                          ::   [[bbdb:Mohsen.*Banan]]  :: http://mohsen.1.banan.byname.net  E|
 ####+END
 * B|
 ####+BEGIN: blee:bxPanel:footerPanelControls
-* [[elisp:(show-all)][(>]] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+* [[elisp:(show-all)][(>]] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 * /Footer Controls/ ::  [[elisp:(blee:bnsm:menu-back)][Back]]  [[elisp:(toggle-read-only)][toggle-read-only]]  [[elisp:(show-all)][Show-All]]  [[elisp:(org-shifttab)][Cycle Glob Vis]]  [[elisp:(delete-other-windows)][1 Win]]  [[elisp:(save-buffer)][Save]]   [[elisp:(kill-buffer)][Quit]]  [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ####+BEGIN: blee:bxPanel:footerOrgParams
-* [[elisp:(show-all)][(>]] [[elisp:(describe-function 'org-dblock-write:blee:bxPanel:footerOrgParams)][dbf]]
 * [[elisp:(show-all)][|n]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_     [[elisp:(org-cycle)][| *= Org-Mode Local Params: =* | ]]
 #+STARTUP: overview
 #+STARTUP: lognotestate
@@ -371,9 +738,9 @@ to /bisos/platform/sys/cbm/    file.
 
 ####+END
 ####+BEGIN: blee:bxPanel:footerEmacsParams :primMode "org-mode"
-* [[elisp:(show-all)][(>]] [[elisp:(describe-function 'org-dblock-write:blee:bxPanel:footerEmacsParams)][dbf]]
 * [[elisp:(show-all)][|n]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_     [[elisp:(org-cycle)][| *= Emacs Local Params: =* | ]]
 # Local Variables:
+# eval: (setq-local toc-org-max-depth 4)
 # eval: (setq-local ~selectedSubject "noSubject")
 # eval: (setq-local ~primaryMajorMode 'org-mode)
 # eval: (setq-local ~blee:panelUpdater nil)
