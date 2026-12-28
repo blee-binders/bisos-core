@@ -76,8 +76,10 @@
 | [[CBM]]                    | Capability Bundle Materialization: a leaf pointing to a CBS, with its gate   |
 | [[CBM-Tree]]               | =sys/cbm/<realm>/<capabilityType>/<name>/= in a sysChar-BXO                    |
 | [[Capability-Layers]]      | Generic package, then CapabilityBPO and niching                              |
-| [[CapabilityQualifier]]    | PlatformModel, Abode, PlatformPurpose, Realm: checked by the CBS             |
+| [[CapabilityQualifier]]    | Model, Abode, Purpose, Materializer: whether and how a CBS materializes      |
 | [[CapabilityDisqualified]] | What a CBS reports, and stops, on a qualifier mismatch                       |
+| [[Materializer]]           | The branch of the CBM tree that requests a materialization                   |
+| [[Rpyc-Reach]]             | An rpyc capability's variant: where its performer binds                      |
 | [[Platform-Character]]     | Models, Abodes, Purposes, Distros: the initials of a Platform-BPO id         |
 | [[Platform-Construction]]  | Always through a Platform-BXO: Generic-Public, Generic-Sited, Specific-Sited |
 | [[PlatformModel]]          | What encloses the platform: pure, Host, Guest, container                     |
@@ -86,7 +88,7 @@
 | [[Rims]]                   | Exposed, Inner and Outer (roaming) Rim: abodes inside the edge               |
 | [[Rings]]                  | Public Rings: the abodes outside the edge, on the public Internet            |
 | [[PlatformPurpose]]        | What a platform is for (enum Purposes); stored as the file-param =function=    |
-| [[Realm]]                  | The customization domain a capability is specified for                       |
+| [[Realm]]                  | The Materializer's realm: the customization domain of the request            |
 | [[pbs]]                    | Portable ByStar Service, instantiated as PBSIs                               |
 | [[pbsi]]                   | A PBSI's repos, BPO and account                                              |
 | [[paai]]                   | Possession Assertable Autonomous Identity                                    |
@@ -346,6 +348,9 @@ gathering.
    Its character (which capabilities it has) is defined by a [[sysChar-BXO]]. Platforms are disposable (see [[platformReconstruction]]):
    a RawCbm-Platform because it is generic (any copy will do), a Sited-Platform because its [[Platform-BPO]] fully
    defines it (it can be regenerated exactly).
+   - Formerly Container (=cntnr=): decided 2026-12-28, Container is now Platform and its abbreviation
+     =pltfrm=, in names, code and text. Applied in bisos.cmdb; the rest (siteRegistrars' =container_*=,
+     bisos.platform's stored =container.fps=, bash) is planned in bisos-pip/cmdb AI-WorkPlan.org Stage 5.
    - Realized in :: =bisos.platform= (=platformBases=, =platformCharName= and its enum modules; no panel yet), [[file:/bisos/git/bxRepos/bisos-pip/capability/py3/panels/bisos.capability/_nodeBase_/fullUsagePanel-en.org][bisos.capability]] (its CBM tree)
    - On this platform :: [[bashRun:platformBasesUpdate.cs -i platformBase obtain | xargs realpath][$which-sysChar-BXO]] | [[bashRun:systemd-detect-virt][$virt]] | [[bashRun:hostnamectl][$hostnamectl]]
 ** Build evolution of a platform, two paths from a [[Raw-Platform]]:
@@ -569,10 +574,10 @@ to /bisos/platform/sys/cbm/    file (the CBM tree; on the generic path: =sysCbmM
    RawCbm-Platform.
    - On this platform :: [[bashRun:webSitesEnabled.cs -i sitesList][$internal-sites]] | [[bashRun:webSitesEnabled.cs -i verify][$verify-sites]]
      (the =hereWeb= capabilities materialized here, and whether each answers)
-** /<<CapabilityQualifier>>::/ A property of the platform that decides whether a capability may be materialized
-   there. The [[CBS]] states which values it applies to and checks them; on a mismatch it reports
-   /<<CapabilityDisqualified>>/ and stops. The [[CBM]] gate says whether a capability is wanted; its qualifiers say
-   whether it can be here.
+** /<<CapabilityQualifier>>::/ A property that decides whether a capability may be materialized here, and
+   how: the qualifiers select the variant of its materialization. The [[CBS]] states which values it applies
+   to and checks them; on a mismatch it reports /<<CapabilityDisqualified>>/ and stops. The [[CBM]] gate says
+   whether a capability is wanted; its qualifiers say whether it can be here, and in which variant.
    | Qualifier       | Values                         | Known by                      | Applies        |
    |-----------------+--------------------------------+-------------------------------+----------------|
    | PlatformModel   | pure, Host (kvm), Guest (kvm), | detected                      | both paths     |
@@ -581,15 +586,37 @@ to /bisos/platform/sys/cbm/    file (the CBM tree; on the generic path: =sysCbmM
    |                 | Public Rings                   |                               |                |
    | PlatformPurpose | LinuxU, Server, Devel, ...     | registered (Platform-BPO);    | both paths     |
    |                 |                                | declared on the generic path  |                |
-   | Realm           | the ByStar Realms              | the leaf's place in the tree; | both paths     |
-   |                 |                                | the CBS checks it             |                |
+   | Materializer    | =<bxo>:<realm>/<capType>=      | the leaf's place in the tree; | both paths     |
+   |                 | (its realm: a ByStar Realm)    | passed to the CBS             |                |
    - /<<PlatformModel>>/: what encloses the platform (see Host, Guest, Non-Virtualized in [[Systems Terminology]]).
    - /<<Abode>>/: where on the network the platform is (see ByStar Network Abodes, below); only a
      [[Sited-Platform]] has one, declared in its [[Platform-BPO]].
    - [[PlatformPurpose]]: what the platform is for (the enum =Purposes=), on both paths.
-   - /<<Realm>>/: one of the [[ByStar-Realms]], declared by the leaf's place in the [[CBM-Tree]]; a customization
-     domain. A capability specified as =collective= may actually do =site=: the CBS catches that
-     (CapabilityDisqualified). A realm does not forbid anything by itself.
+   - Model, Abode and Purpose are properties of the platform: every CBS on it sees the same values. The
+     [[Materializer]] is a property of the request: one CBS on one platform can be materialized from two
+     leaves.
+** /<<Materializer>>::/ The branch of a [[CBM-Tree]] that requests a materialization: the tree's BXO, the
+   leaf's realm and capability type, e.g. =bro_rawBisosPlatform:site/rpyc=. A leaf passes it to its CBS as
+   =--materializer=; a CBS run directly has =direct=, whose realm is =collective=.
+   - A CBS that declares materializers (=cba_seed.setup(materializers={realm: seedType})=) is materialized
+     only from those realms, each with its own seed type, and passes the materializer to its assemble;
+     another realm is CapabilityDisqualified. A CBS that declares none ignores it.
+   - /<<Realm>>/: the materializer's realm, one of the [[ByStar-Realms]]; a customization domain. A realm
+     does not forbid anything by itself: the CBS's materializers do.
+   - Example, one CBS and two leaves (=siteRegistrars-cbs.pcs=): =site/rpyc/siteRegistrars= materializes the
+     performer (a unit, its SAP), =collective/rpyc/siteRegistrars= the invokers (their SAP, from the site).
+   - Realized in :: =bisos.capability= [[file:/bisos/git/bxRepos/bisos-pip/capability/py3/bisos/capability/cbaMaterializer.py][cbaMaterializer.py]]
+** /<<Rpyc-Reach>>::/ The variant of an =rpyc= capability is its reach: where its performer binds
+   (=cbaMaterializer.rpycPerfBinding=), from the materializer and the platform's character.
+   | Platform                         | Materializer | Binding                                          |
+   |----------------------------------+--------------+--------------------------------------------------|
+   | Generic-Public                   | any          | loopback: no real site; regression testing       |
+   | Sited                            | collective   | loopback: the platform's own                     |
+   | Sited, Inner Rim                 | site         | the site's network (not yet: its address source) |
+   | Sited, Outer, Exposed Rim; Rings | site         | loopback: never a roaming or public interface    |
+   - Regression testing on Generic-Public is complete: =/bisos/site= is =bro_rawBisosSite=, a dummy site of
+     one platform; its =site= leaves are enabled there too, so the platform is its own site's registrar and
+     registers itself (store: =bro_rawBisosSiteRegistrars=, a bro_ whose updates git ignores).
    - Docker containers are used only on the generic path (rawBisos materialization).
    - PlatformModel's full set of values is still open (modelAndTerminology Stage 2, 2.2). Its enum is to
      join =bisos.platform='s Models, Abodes, Purposes ([[Platform-Character]]); =bisos.cntnr= is to be

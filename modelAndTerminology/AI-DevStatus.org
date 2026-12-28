@@ -18,6 +18,13 @@ Companion docs: [[file:AI-Activity.org][AI-Activity.org]] (agent guidance / laye
 their Results, the detail behind this summary).
 
 * Current State
+  <2026-12-28 Mon> (from a bisos-pip/av session) New in the panel: =Materializer= (the
+  branch of the CBM tree that requests a materialization; the realm is part of it) and =Rpyc-Reach= (an
+  rpyc capability's binding by platform and materializer); =CapabilityQualifier= now decides "whether
+  and how" (Realm folded into Materializer); the Platform entry records Container -> Platform (=cntnr=
+  -> =pltfrm=). Decided with Mohsen in bisos-pip/facter AI-WorkPlan.org 2.5; code in
+  bisos-pip/capability =cbaMaterializer.py=; the rename across BISOS is planned in bisos-pip/cmdb
+  AI-WorkPlan.org Stage 5.
   <2026-12-25 Fri> =_nodeBase_/fullUsagePanel-en.org= is the single source of truth for the platform model
   and its terms (Stage 2); code and other documents point to its anchors. A sub-activity of
   blee-binders/bisos-core (activity blee-panels), worked from sessions rooted elsewhere (foreign to them).
