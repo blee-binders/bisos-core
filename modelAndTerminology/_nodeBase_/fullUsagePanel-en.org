@@ -351,6 +351,9 @@ gathering.
    - Formerly Container (=cntnr=): decided 2026-12-28, Container is now Platform and its abbreviation
      =pltfrm=, in names, code and text. Applied in bisos.cmdb; the rest (siteRegistrars' =container_*=,
      bisos.platform's stored =container.fps=, bash) is planned in bisos-pip/cmdb AI-WorkPlan.org Stage 5.
+   - Not NetBox's Platform: in NetBox (the CMDB's projection, bisos.netbox) "Platform" is the OS. A BISOS Platform
+     is a NetBox VirtualMachine (a container or a Virt guest, in a Cluster on its box's Device) or, for Pure, the
+     Device itself; its OS is NetBox's Platform (bisos-pip/cmdb =cmdbNetbox.py=).
    - Realized in :: =bisos.platform= (=platformBases=, =platformCharName= and its enum modules; no panel yet), [[file:/bisos/git/bxRepos/bisos-pip/capability/py3/panels/bisos.capability/_nodeBase_/fullUsagePanel-en.org][bisos.capability]] (its CBM tree)
    - On this platform :: [[bashRun:platformBasesUpdate.cs -i platformBase obtain | xargs realpath][$which-sysChar-BXO]] | [[bashRun:systemd-detect-virt][$virt]] | [[bashRun:hostnamectl][$hostnamectl]]
 ** Build evolution of a platform, two paths from a [[Raw-Platform]]:

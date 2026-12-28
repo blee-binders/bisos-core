@@ -18,6 +18,9 @@ Companion docs: [[file:AI-Activity.org][AI-Activity.org]] (agent guidance / laye
 their Results, the detail behind this summary).
 
 * Current State
+  <2026-12-28 Mon> (from a bisos-pip/av session) The Platform entry notes that NetBox's "Platform" is
+  the OS: a BISOS Platform is a NetBox VirtualMachine (a container or Virt guest, in a Cluster on its
+  box's Device) or, for Pure, the Device itself (bisos-pip/cmdb =cmdbNetbox.py=, AI-WorkPlan.org 4.2).
   <2026-12-28 Mon> (from a bisos-pip/av session) New in the panel: =Materializer= (the
   branch of the CBM tree that requests a materialization; the realm is part of it) and =Rpyc-Reach= (an
   rpyc capability's binding by platform and materializer); =CapabilityQualifier= now decides "whether
