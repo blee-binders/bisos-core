@@ -80,9 +80,9 @@
 | [[CapabilityDisqualified]] | What a CBS reports, and stops, on a qualifier mismatch                       |
 | [[Materializer]]           | The branch of the CBM tree that requests a materialization                   |
 | [[Rpyc-Reach]]             | An rpyc capability's variant: where its performer binds                      |
-| [[Platform-Character]]     | Models, Abodes, Purposes, Distros: the initials of a Platform-BPO id         |
+| [[Platform-Character]]     | ModelTag, Abodes, Purposes, Distros: the initials of a Platform-BPO id       |
 | [[Platform-Construction]]  | Always through a Platform-BXO: Generic-Public, Generic-Sited, Specific-Sited |
-| [[PlatformModel]]          | What encloses the platform: pure, Host, Guest, container                     |
+| [[PlatformModel]]          | Detected: pure, host.kvm, guest.kvm, container.docker.sysd, ...              |
 | [[Abode]]                  | Where on the network a sited platform is (rims and rings)                    |
 | [[Abode-Edge]]             | Edge: between the public digital world and the physical world                |
 | [[Rims]]                   | Exposed, Inner and Outer (roaming) Rim: abodes inside the edge               |
@@ -407,7 +407,7 @@ gathering.
 ** /Host/:: Qualifier for System in Virtualization host context
 ** /Guest/:: Qualifier for System in Virtualization guest context
 ** /Non-Virtualized/:: (/Pure/) Qualifier for System when not virtualized.
-   - Realized in :: =bisos.platform= =Models= ([[Platform-Character]]); the detected [[PlatformModel]] is TODO 2.2
+   - Realized in :: =bisos.platform= =ModelTag= ([[Platform-Character]]) and the detected [[PlatformModel]]
    - On this platform :: [[bashRun:systemd-detect-virt][$virt]] | [[bashRun:hostnamectl][$hostnamectl]]
 ** ====
 ** /UsageEnvironmentPlatform/::
@@ -415,32 +415,32 @@ gathering.
 ** ====
 **  what are other names for computer
 ** B|
-####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Platform Character: Models, Abodes, Purposes, Distros" :anchor "Platform-Character" :extraInfo ""
+####+BEGIN: blee:bxPanel:foldingSection :outLevel 1 :sep t :title "Platform Character: ModelTag, Abodes, Purposes, Distros" :anchor "Platform-Character" :extraInfo ""
 * /[[elisp:(beginning-of-buffer)][|^]]  [[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]] [[elisp:(delete-other-windows)][|1]]/ 
-* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Platform Character: Models, Abodes, Purposes, Distros:* |]] <<Platform-Character>>   [[elisp:(org-shifttab)][<)]] E|
+* [[elisp:(show-all)][(>]]  _[[elisp:(blee:menu-sel:outline:popupMenu)][±]]_  _[[elisp:(blee:menu-sel:navigation:popupMenu)][Ξ]]_       [[elisp:(outline-show-subtree+toggle)][| *Platform Character: ModelTag, Abodes, Purposes, Distros:* |]] <<Platform-Character>>   [[elisp:(org-shifttab)][<)]] E|
 ####+END
 ** +
 ** /Platform-Character::/ The recorded character of a Platform-BXO ([[Platform-Construction]]): enumerations
    whose initials make up its id, as in a [[Platform-BPO]]'s =pmp_<model><abode><purpose>-<nu>=. E.g.
    =pmp_HSS-1001= is a Host, in the Shield abode, a Server, number 1001; =GAG-raw_= (bro_rawBisosPlatform)
    is Generic, Auto, Generic. The site registrars store these ids: an initial, once used, never changes.
-   - Realized in :: =bisos.platform=, one module per enum: [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformModels.py][platformModels.py]] (=Models=),
+   - Realized in :: =bisos.platform=, one module per enum: [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformModels.py][platformModels.py]] (=ModelTag=, [[PlatformModel]]),
      [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformAbodes.py][platformAbodes.py]] (=Abodes=), [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformPurposes.py][platformPurposes.py]] (=Purposes=),
      [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformDistros.py][platformDistros.py]] (=Distros=); a CBM applicability check imports only the one it
      needs. [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformCharName.py][platformCharName.py]] (=PlatformCharName=, which composes and parses the id)
      re-exports them. Moved from =bisos.cntnr= (TODO 3.3).
    - On this platform :: [[bashRun:cntnrCharName.cs -i withInitialsName_getDict HSS-1001][$getDict-HSS-1001]]
      (=platformCharName.cs= once released); this platform's own id: see [[Platform-BPO]]
-** /Models/:: How the platform is enclosed, as registered.
+** /ModelTag/:: How the platform is enclosed, as registered (=Models= until 2026-12-29, still an alias).
    | Member  | Initial | Meaning                                                             |
    |---------+---------+---------------------------------------------------------------------|
    | Host    | H       | A Box that hosts KVM guests (Host, in [[Systems Terminology]])          |
    | Pure    | P       | A Box, not virtualized (Non-Virtualized)                            |
    | Virt    | V       | A virtual machine: a Guest                                          |
    | Generic | G       | Not fixed by the record: =GAG-raw_= ([[Platform-Construction]]); detected |
-   The detected [[PlatformModel]] (TODO 2.2) is new and richer: it adds containers, and what a platform
-   can host.
-   - Module :: [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformModels.py][platformModels.py]] (=Models=); stored as the file-param =model=
+   The detected [[PlatformModel]] is richer: it adds containers, and what a platform can host; its
+   ModelTag is =platformBxo.modelTagOf= (a container has none).
+   - Module :: [[file:/bisos/git/bxRepos/bisos-pip/platform/py3/bisos/platform/platformModels.py][platformModels.py]] (=ModelTag=); stored as the file-param =model=
 ** /Abodes/:: Where on the network the platform is ([[Rims]], [[Rings]]). Old and new members coexist.
    | Member       | Initial | Status  | Meaning                                             |
    |--------------+---------+---------+-----------------------------------------------------|
@@ -558,12 +558,17 @@ to /bisos/platform/sys/cbm/    file (the CBM tree; on the generic path: =sysCbmM
    - On this platform :: [[bashRun:compgen -c | grep -e '-cbs\.pcs$' | sort -u][$CBSs-on-PATH]]
 ** /<<CBM>>::/ Capability Bundle Materialization: turning a CBS into installed, configured, running state on this
    platform. A CBM leaf *points to* a CBS (=cbmProc.spcs=: =capabilityName= + =cbsSpec=); it never duplicates it.
-** /<<CBM-Tree>>::/ =sys/cbm/<realm>/<capabilityType>/<capabilityName>/= in a [[sysChar-BXO]] (=bro_rawBisos= as
-   =/bisos/platform=, or the [[Platform-BPO]]); a PALS-BXO declares its own CBMs, planted under =sys/cbm/pals/=.
+** /<<CBM-Tree>>::/ =sys/cbm/<realm>[/<subRealm>...]/<machinery>/<capabilityName>/= in a [[sysChar-BXO]]
+   (=bro_rawBisos= as =/bisos/platform=, or the [[Platform-BPO]]); a PALS-BXO declares its own CBMs, planted
+   under =sys/cbm/pals/=.
    - realm: the [[ByStar-Realms]] customization domain the capability is specified for (=collective=, =site=,
      =platform=, =user=; and =pals=, which is a tree level, not a ByStar Realm).
-   - capability type: how it is delivered: =hereWeb=, =hereMail=, =rpyc=, =induct= (not a service: its CBS
-     inducts software and configuration into the platform, and nothing runs afterwards).
+   - sub-realm (optional, any depth): a grouping within the realm, e.g. =platform/virt= (what makes the
+     platform an enclosure of others: =dockerProc=, =kvm=).
+   - machinery (the capability type): the machinery in use, the leaf's parent. =induct= (no units: its
+     CBS inducts software and configuration, and nothing runs afterwards), =sysd= (units run; pkgd ones,
+     whose files come with the packages, are enabled, never written), =hereWeb= (sysd plus nginx and a
+     =.internal= name), =hereMail=, =rpyc= (sysd plus a SAP).
    - The gate, =cbmProc.control=: =available= (planted, the initial state; never materialized automatically),
      =enabled= (materialized with the tree), =disabled= (skipped). The leaf's outcome log is under =/bisos/var/cbm/=.
    - On this platform :: [[bashRun:grep -H . /bisos/platform/sys/cbm/collective/*/*/cbmProc.control][$cbm-gates]] |
@@ -583,15 +588,21 @@ to /bisos/platform/sys/cbm/    file (the CBM tree; on the generic path: =sysCbmM
    whether a capability is wanted; its qualifiers say whether it can be here, and in which variant.
    | Qualifier       | Values                         | Known by                      | Applies        |
    |-----------------+--------------------------------+-------------------------------+----------------|
-   | PlatformModel   | pure, Host (kvm), Guest (kvm), | detected                      | both paths     |
-   |                 | container (docker)             |                               |                |
+   | PlatformModel   | pure, host.kvm, guest.kvm,     | detected (=platformBxo.=      | both paths     |
+   |                 | container.docker.sysd, ...     | =platformModelDetect=)        |                |
    | Abode           | Outer, Inner, Exposed Rim;     | declared in the Platform-BPO  | Sited-Platform |
    |                 | Public Rings                   |                               |                |
    | PlatformPurpose | LinuxU, Server, Devel, ...     | registered (Platform-BPO);    | both paths     |
    |                 |                                | declared on the generic path  |                |
-   | Materializer    | =<bxo>:<realm>/<capType>=      | the leaf's place in the tree; | both paths     |
+   | Materializer    | =<bxo>:<realm>[/..]/<machnry>= | the leaf's place in the tree; | both paths     |
    |                 | (its realm: a ByStar Realm)    | passed to the CBS             |                |
-   - /<<PlatformModel>>/: what encloses the platform (see Host, Guest, Non-Virtualized in [[Systems Terminology]]).
+   - /<<PlatformModel>>/: what encloses the platform, and what it hosts (see Host, Guest, Non-Virtualized
+     in [[Systems Terminology]]). One detector, exactly one value or an error, never a guess: a closed enum
+     of dotted values (=pure=, =host.kvm=, =guest.<vm>=, =container.<engine>.<sysd|confined>=). Decisions
+     match glob patterns: a CBS declares =cba_seed.setup(platformModels=[...])=, checked by
+     =cbs_materialize= before anything is installed (=bisos.capability= =cbaPlatformModel=). host.kvm:
+     bare metal with =/dev/kvm= and libvirtd installed. The registered =ModelTag= is derived (pure P,
+     host H, guest V).
    - /<<Abode>>/: where on the network the platform is (see ByStar Network Abodes, below); only a
      [[Sited-Platform]] has one, declared in its [[Platform-BPO]].
    - [[PlatformPurpose]]: what the platform is for (the enum =Purposes=), on both paths.
@@ -621,10 +632,9 @@ to /bisos/platform/sys/cbm/    file (the CBM tree; on the generic path: =sysCbmM
      one platform; its =site= leaves are enabled there too, so the platform is its own site's registrar and
      registers itself (store: =bro_rawBisosSiteRegistrars=, a bro_ whose updates git ignores).
    - Docker containers are used only on the generic path (rawBisos materialization).
-   - PlatformModel's full set of values is still open (modelAndTerminology Stage 2, 2.2). Its enum is to
-     join =bisos.platform='s Models, Abodes, Purposes ([[Platform-Character]]); =bisos.cntnr= is to be
-     retired.
-   - On this platform :: [[bashRun:systemd-detect-virt][$PlatformModel-hint]] (until a detector exists, TODO 2.2); Abode: none
+   - PlatformModel is =bisos.platform='s, beside ModelTag, Abodes, Purposes ([[Platform-Character]]);
+     =bisos.cntnr= is to be retired.
+   - On this platform :: [[bashRun:platformBxo.cs -i platformModel][$PlatformModel]]; Abode: none
      on an unsited platform; PlatformPurpose: not yet declared on a generic platform.
 ** Related sections below: PALS Materialization (a special form of capability materialization), PBSI Materialization.
 ** -B|

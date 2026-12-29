@@ -230,6 +230,19 @@ Tested here: the writer's bash against a scratch directory (a podman rootless-sy
 podman, detected docker), then =conveyUpdate= alone (stale names removed): 10 PASS, 1 WARN (profile guessed).
 Not tested: a real container from dockerProc (this host is one, and dockerProc refuses to run inside a container);
 the standalone way (=containerManage.sh=) writes no channel: its profile is guessed.
+<2026-12-29 Tue> PlatformModel realized (decided with Mohsen, from a bisos-pip/av session, for bisos-pip/dockerProc
+AI-WorkPlan.org 12.1): one detector, exactly one value of a closed enum or an error, never a guess; values lowercase
+and dotted (=pure=, =host.kvm=, =guest.<vm>=, =container.<engine>.<sysd|confined>=), so decisions match glob
+patterns; Host is detected (=/dev/kvm= and libvirtd installed); the container profile is only what PID 1 shows
+(privileged is beyond what decisions need). =Models= renamed =ModelTag= (the registered character, kept as an
+alias for bisos.cntnr and bisos.siteRegistrars); the ModelTag of a PlatformModel is derived. Done: bisos-pip/platform
+=platformModels.py= (=ModelTag=, =PlatformModel=), =platformBxo.py= (=platformModelDetect=, =modelMatches=,
+=modelTagOf=, conveyed as =platformModel=, checked by =charReport=, Cmnd =platformModel=); the panel (glossary,
+Platform Character's ModelTag, CBM-Tree with sub-realms and machinery, the PlatformModel entry and qualifier row,
+its "On this platform" button). The CapabilityQualifier is checked by a CBS: bisos.capability =cbaPlatformModel=.
+Tested here (=container.docker.sysd=); the detector's other branches with given values only.
+Not done: the three old detectors listed above (capability cbmVerify, lcnt lcntMultiMediaInfo, bsip4
+sysChar_lib.sh) still detect on their own; =enclosure= is still conveyed beside =platformModel=.
 ** TODO [#B] <<2.3>> The old terms elsewhere :aiAndMe:
 :PROPERTIES:
 :ORIGIN: Mohsen

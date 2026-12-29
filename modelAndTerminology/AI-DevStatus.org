@@ -18,6 +18,11 @@ Companion docs: [[file:AI-Activity.org][AI-Activity.org]] (agent guidance / laye
 their Results, the detail behind this summary).
 
 * Current State
+  <2026-12-29 Tue> (from a bisos-pip/av session) PlatformModel realized (AI-WorkPlan.org 2.2 Results): one detector
+  in bisos.platform, a closed enum of dotted lowercase values (=pure=, =host.kvm=, =guest.<vm>=,
+  =container.<engine>.<sysd|confined>=), decisions by glob pattern (a CBS's =platformModels=); =Models= renamed
+  =ModelTag=. The panel: CBM-Tree with sub-realms and machinery (=sysd=, pkgd units), the PlatformModel entry and
+  qualifier row, Platform Character's ModelTag. Used by bisos-pip/dockerProc AI-WorkPlan.org 12.1 and bisos-pip/kvm 2.1.
   <2026-12-28 Mon> (from a bisos-pip/av session) The Platform entry notes that NetBox's "Platform" is
   the OS: a BISOS Platform is a NetBox VirtualMachine (a container or Virt guest, in a Cluster on its
   box's Device) or, for Pure, the Device itself (bisos-pip/cmdb =cmdbNetbox.py=, AI-WorkPlan.org 4.2).
