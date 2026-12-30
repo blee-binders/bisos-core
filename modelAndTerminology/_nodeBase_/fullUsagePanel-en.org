@@ -75,6 +75,7 @@
 | [[CBS]]                    | Capability Bundle Specification: =<name>-cbs.pcs=, in the capability's package |
 | [[CBM]]                    | Capability Bundle Materialization: a leaf pointing to a CBS, with its gate   |
 | [[CBM-Tree]]               | =sys/cbm/<realm>/<capabilityType>/<name>/= in a sysChar-BXO                    |
+| [[CBM-Walk-Order]]         | =sys/cbm/cbmWalkOrder.spcs=: materialization order, stated; repeats allowed    |
 | [[Capability-Layers]]      | Generic package, then CapabilityBPO and niching                              |
 | [[CapabilityQualifier]]    | Model, Abode, Purpose, Materializer: whether and how a CBS materializes      |
 | [[CapabilityDisqualified]] | What a CBS reports, and stops, on a qualifier mismatch                       |
@@ -573,6 +574,20 @@ to /bisos/platform/sys/cbm/    file (the CBM tree; on the generic path: =sysCbmM
      =enabled= (materialized with the tree), =disabled= (skipped). The leaf's outcome log is under =/bisos/var/cbm/=.
    - On this platform :: [[bashRun:grep -H . /bisos/platform/sys/cbm/collective/*/*/cbmProc.control][$cbm-gates]] |
                          [[bashRun:ls /bisos/var/cbm][$cbm-status-logs]]
+** /<<CBM-Walk-Order>>::/ The order in which a [[CBM-Tree]]'s CBMs are materialized, stated at the tree's top:
+   =sys/cbm/cbmWalkOrder.spcs=. The tree reflects customization domains (realm, sub-realm, machinery: who may
+   customize what); it cannot also reflect run-time dependencies. So the order is its own explicit list.
+   - An entry is a branch (walked in its own =branchesOrdered=) or a single leaf, with why it is at that
+     place. Branches and leaves repeat as needed, e.g. =site/rpyc= (the site's performers), then
+     =collective/rpyc= (the invokers), then =site/hereWeb= (NetBox), then =site/induct/cmdb= (the sync into it).
+   - It orders what must be *running* before the next entry runs. What a CBM needs *installed*, its sbom
+     and bootstrap bring themselves.
+   - Two lists: =walkOrder= (materialized in order, repeats included) and =afterVerify= (materialized again
+     after the verify, e.g. platform.internal, which shows the verify report). Verify visits each leaf once.
+   - The order belongs to the platform's tree, not to =bisos.capability=: another [[sysChar-BXO]] may order
+     differently. No order, no walk: =sysCbmManage.cs -i fullyMaterialize= stops without one.
+   - On this platform :: [[bashRun:cd /bisos/platform/sys/cbm && ./cbmWalkOrder.spcs -i walkOrder_list][$cbm-walk-order]]
+   - Realized in :: =bisos.capability= [[file:/bisos/git/bxRepos/bisos-pip/capability/py3/bisos/capability/cbmWalkOrder_seedInfo.py][cbmWalkOrder_seedInfo.py]]
 ** /<<Capability-Layers>>::/ How a capability reaches real use:
    1) Generic CBM package (=bisos.<name>=): minimal, out-of-the-box, reachable as =<name>.internal=; materialized
       on a [[RawCbm-Platform]] from =bro_rawBisos=, and so regression-testable.
@@ -617,8 +632,8 @@ to /bisos/platform/sys/cbm/    file (the CBM tree; on the generic path: =sysCbmM
      another realm is CapabilityDisqualified. A CBS that declares none ignores it.
    - /<<Realm>>/: the materializer's realm, one of the [[ByStar-Realms]]; a customization domain. A realm
      does not forbid anything by itself: the CBS's materializers do.
-   - Example, one CBS and two leaves (=siteRegistrars-cbs.pcs=): =site/rpyc/siteRegistrars= materializes the
-     performer (a unit, its SAP), =collective/rpyc/siteRegistrars= the invokers (their SAP, from the site).
+   - Example, an rpyc capability as two (Perf and Inv): =site/rpyc/siteRegistrarsPerf= materializes the
+     performer (a unit, its SAP), =collective/rpyc/siteRegistrarsInv= the invokers (their SAP, from the site).
    - Realized in :: =bisos.capability= [[file:/bisos/git/bxRepos/bisos-pip/capability/py3/bisos/capability/cbaMaterializer.py][cbaMaterializer.py]]
 ** /<<Rpyc-Reach>>::/ The variant of an =rpyc= capability is its reach: where its performer binds
    (=cbaMaterializer.rpycPerfBinding=), from the materializer and the platform's character.
